@@ -1,15 +1,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { composePosterSvg } from "./poster.mjs";
+import { composePosterSplit } from "./poster.mjs";
 import { fetchAvatarDataUri } from "../src/fonts.mjs";
 import { fetchGitHubProfileData, selectProjects } from "../src/github-data.mjs";
 import { computeLanguageBreakdown, computeStreaks } from "../src/stats.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const POSTER_PATH = path.join(ROOT, "assets", "poster.svg");
-const CACHE_PATH = path.join(ROOT, "assets", "cache.json");
-const MAX_POSTER_BYTES = 450 * 1024;
+const ASSETS_DIR = path.join(ROOT, "assets");
+const CACHE_PATH = path.join(ASSETS_DIR, "cache.json");
+const MAX_TOTAL_BYTES = 700 * 1024;
 
 function replaceBlock(doc, name, inner) {
   const start = `<!-- ${name}:START -->`;
@@ -24,7 +24,7 @@ async function main() {
   const config = JSON.parse(
     fs.readFileSync(path.join(ROOT, "profile.config.json"), "utf8"),
   );
-  fs.mkdirSync(path.dirname(POSTER_PATH), { recursive: true });
+  fs.mkdirSync(ASSETS_DIR, { recursive: true });
 
   let avatarDataUri = null;
   try {
@@ -81,11 +81,11 @@ async function main() {
     );
   } catch (err) {
     console.warn(
-      `[keep-prev] GitHub API unavailable (${err?.message || err}); using cached data for poster.`,
+      `[keep-prev] GitHub API unavailable (${err?.message || err}); using cached data.`,
     );
   }
 
-  const posterSvg = composePosterSvg({
+  const { posterTop, linkBadges, posterBottom } = composePosterSplit({
     config,
     avatarDataUri,
     projects: cache.projects,
@@ -94,16 +94,27 @@ async function main() {
     weeks: cache.weeks,
   });
 
-  fs.writeFileSync(POSTER_PATH, posterSvg, "utf8");
-  const bytes = Buffer.byteLength(posterSvg, "utf8");
+  const outputs = [
+    ["assets/poster-top.svg", posterTop],
+    ...Object.entries(linkBadges).map(([name, svg]) => [`assets/${name}`, svg]),
+    ["assets/poster-bottom.svg", posterBottom],
+  ];
+
+  let totalBytes = 0;
+  console.log("\n=== Split poster asset sizes ===");
+  for (const [rel, svg] of outputs) {
+    fs.writeFileSync(path.join(ROOT, rel), svg, "utf8");
+    const bytes = Buffer.byteLength(svg, "utf8");
+    totalBytes += bytes;
+    console.log(`  ${rel.padEnd(32)} ${(bytes / 1024).toFixed(1)} KB`);
+  }
   console.log(
-    `assets/poster.svg: ${(bytes / 1024).toFixed(1)} KB / ${(MAX_POSTER_BYTES / 1024).toFixed(0)} KB`,
+    `  TOTAL (${outputs.length} files)`.padEnd(34) +
+      `${(totalBytes / 1024).toFixed(1)} KB / ${(MAX_TOTAL_BYTES / 1024).toFixed(0)} KB`,
   );
 
-  // Render minimal README.md: ONE <img> + plain accessible markdown links
-  const altText = [
-    `${config.name} (@${config.handle})`,
-    config.roles.join(", "),
+  const topAlt = `${config.name} (@${config.handle}) — ${config.roles.join(", ")}`;
+  const bottomAlt = [
     `Tech stack: ${config.stack.map((s) => s.name).join(", ")}`,
     cache.projects.length > 0
       ? `Pinned projects: ${cache.projects.map((p) => p.name).join(", ")}`
@@ -112,6 +123,12 @@ async function main() {
   ]
     .filter(Boolean)
     .join(" — ");
+
+  const linksRow =
+    `<a href="${config.links.portfolio}"><img src="assets/link-portfolio.svg" width="25%" alt="Portfolio" /></a>` +
+    `<a href="${config.links.linkedin}"><img src="assets/link-linkedin.svg" width="25%" alt="LinkedIn" /></a>` +
+    `<a href="mailto:${config.links.email}"><img src="assets/link-email.svg" width="25%" alt="Email" /></a>` +
+    `<a href="${config.links.instagram}"><img src="assets/link-instagram.svg" width="24.9%" alt="Instagram" /></a>`;
 
   const projectLinksLine =
     cache.projects.length > 0
@@ -123,8 +140,14 @@ async function main() {
   let readme = fs.readFileSync(path.join(ROOT, "README.template.md"), "utf8");
   readme = replaceBlock(
     readme,
-    "POSTER",
-    `<img src="assets/poster.svg" width="100%" alt="${altText}" />`,
+    "POSTER_TOP",
+    `<img src="assets/poster-top.svg" width="100%" alt="${topAlt}" />`,
+  );
+  readme = replaceBlock(readme, "LINKS_ROW", linksRow);
+  readme = replaceBlock(
+    readme,
+    "POSTER_BOTTOM",
+    `<img src="assets/poster-bottom.svg" width="100%" alt="${bottomAlt}" />`,
   );
   readme = replaceBlock(readme, "PROJECT_LINKS", projectLinksLine);
   readme = replaceBlock(readme, "INTRO", config.intro);

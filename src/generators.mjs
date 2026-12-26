@@ -462,36 +462,40 @@ export function generateStreakSvg(streak) {
 }
 
 /**
- * 9. city.svg (888x360) — true 30-degree isometric contribution city
- *    - 7 weekdays x 53 weeks, drawn back-to-front
- *    - 3-face prisms: lighter top, mid left, darker right
- *    - height capped at 95th percentile, min 2px for any contribution, 0 = flat tile
+ * 9. city.svg (888x704) — big, true 30-degree isometric contribution city
+ *    - Unit edge s = 15.5, week axis (+cos30*s, -sin30*s), day axis (+cos30*s, +sin30*s)
+ *    - 7 weekdays x 53 weeks, drawn strictly back-to-front (w desc, d asc)
+ *    - 3-face prisms: lighter top, mid left, darker right (5 flame-orange tones)
+ *    - Heights: h = 0 flat faint tile; else min(cap, 3 + k*sqrt(count)), cap = 6*s
  */
 export function generateCitySvg(weeks, totalContributions) {
   const faces = COLORS.cityFaces;
   const recentWeeks = (weeks || []).slice(-53);
+  const numWeeks = 53;
 
-  const positives = [];
+  const s = 15.5;
+  const cos30 = 0.8660254;
+  const sin30 = 0.5;
+  const dx = cos30 * s; // 13.423
+  const dy = sin30 * s; // 7.75
+  const tileGap = 0.88; // slight gap so adjacent tall towers read as separate columns
+  const hw = dx * tileGap;
+  const hh = dy * tileGap;
+
+  const originX = 52;
+  const originY = 560;
+  const cap = Math.round(6 * s); // 93
+
+  // Find max positive contribution for sqrt height scaling
+  let maxCount = 0;
   for (const wk of recentWeeks) {
     for (const day of wk?.contributionDays || []) {
       const c = Number(day?.contributionCount ?? 0);
-      if (c > 0) positives.push(c);
+      if (c > maxCount) maxCount = c;
     }
   }
-  positives.sort((a, b) => a - b);
-  const p95 =
-    positives.length > 0
-      ? positives[
-          Math.min(positives.length - 1, Math.floor(positives.length * 0.95))
-        ]
-      : 1;
+  const k = maxCount > 0 ? Math.max(8, (cap - 3) / Math.sqrt(maxCount)) : 12;
 
-  const hw = 7.2;
-  const hh = 4.15;
-  const originX = 48;
-  const originY = 232;
-  const maxH = 54;
-  const numWeeks = Math.max(53, recentWeeks.length);
   const months = [
     "Jan",
     "Feb",
@@ -508,50 +512,54 @@ export function generateCitySvg(weeks, totalContributions) {
   ];
   const monthLabels = [];
   let lastMonth = -1;
+  let lastLabelX = -999;
 
-  const prisms = [];
+  // Compute month labels cleanly along the bottom (never overlapping blocks)
   for (let w = 0; w < numWeeks; w += 1) {
+    const day = recentWeeks[w]?.contributionDays?.[0];
+    if (!day?.date) continue;
+    const m = parseInt(day.date.slice(5, 7), 10) - 1;
+    if (m >= 0 && m < 12 && m !== lastMonth) {
+      lastMonth = m;
+      const mx = originX + w * dx + 0.5 * dx;
+      if (mx - lastLabelX >= 48 && mx <= 845) {
+        lastLabelX = mx;
+        monthLabels.push(
+          `<g transform="translate(${mx.toFixed(1)}, 636)">` +
+            `<line x1="0" y1="-6" x2="0" y2="0" stroke="${COLORS.muted}" stroke-opacity="0.5" stroke-width="1" />` +
+            `<text x="0" y="14" text-anchor="middle" class="mono" font-family="${FONTS.mono}" font-size="11" font-weight="500" fill="${COLORS.muted}">${months[m]}</text>` +
+            `</g>`,
+        );
+      }
+    }
+  }
+
+  // Strictly back-to-front painter's order: w descending (back right -> front left), d ascending (top -> bottom)
+  const prisms = [];
+  for (let w = numWeeks - 1; w >= 0; w -= 1) {
     const wkDays = recentWeeks[w]?.contributionDays || [];
     for (let d = 0; d < 7; d += 1) {
       const day = wkDays[d];
       const count = Number(day?.contributionCount ?? 0);
-      if (d === 0 && day?.date) {
-        const m = parseInt(day.date.slice(5, 7), 10) - 1;
-        if (m >= 0 && m < 12 && m !== lastMonth) {
-          lastMonth = m;
-          const mx = originX + w * hw * 1.92;
-          const my = originY + w * -hh * 0.56 + 104;
-          if (mx > 36 && mx < 850) {
-            monthLabels.push(
-              `<text x="${mx.toFixed(1)}" y="${Math.min(312, Math.max(200, my)).toFixed(1)}" class="mono" font-family="${FONTS.mono}" font-size="9.5" font-weight="500" fill="${COLORS.muted}">${months[m]}</text>`,
-            );
-          }
-        }
-      }
 
-      const cx = originX + w * (hw * 1.92) + d * (hw * 1.48);
-      const cy = originY + w * (-hh * 0.56) + d * (hh * 2.15);
+      const cx = originX + (w + d) * dx;
+      const cy = originY + (d - w) * dy;
 
-      const level =
-        count === 0
-          ? 0
-          : count <= Math.max(1, p95 * 0.25)
-            ? 1
-            : count <= Math.max(2, p95 * 0.5)
-              ? 2
-              : count <= Math.max(4, p95 * 0.8)
-                ? 3
-                : 4;
       const h =
         count === 0
           ? 0
-          : Math.max(
-              2,
-              Math.min(
-                maxH,
-                Math.round((Math.min(count, p95) / Math.max(1, p95)) * maxH),
-              ),
-            );
+          : Math.min(cap, Math.max(6, Math.round(3 + k * Math.sqrt(count))));
+      const ratio = cap > 0 ? h / cap : 0;
+      const level =
+        count === 0
+          ? 0
+          : ratio <= 0.25
+            ? 1
+            : ratio <= 0.5
+              ? 2
+              : ratio <= 0.78
+                ? 3
+                : 4;
       const shade = faces[level];
 
       const top = `${cx.toFixed(1)},${(cy - h - hh).toFixed(1)}`;
@@ -561,14 +569,14 @@ export function generateCitySvg(weeks, totalContributions) {
 
       if (h === 0) {
         prisms.push(
-          `<polygon data-tile="1" points="${top} ${right} ${bottom} ${left}" fill="${shade.top}" stroke="${COLORS.bg}" stroke-opacity="0.35" stroke-width="0.4" />`,
+          `<polygon data-tile="1" data-w="${w}" data-d="${d}" points="${top} ${right} ${bottom} ${left}" fill="${shade.top}" stroke="${COLORS.bg}" stroke-opacity="0.4" stroke-width="0.6" />`,
         );
       } else {
         const bRight = `${(cx + hw).toFixed(1)},${cy.toFixed(1)}`;
         const bBottom = `${cx.toFixed(1)},${(cy + hh).toFixed(1)}`;
         const bLeft = `${(cx - hw).toFixed(1)},${cy.toFixed(1)}`;
         prisms.push(
-          `<g class="bar" data-tile="1" style="animation-delay:${(w * 0.014).toFixed(3)}s">` +
+          `<g class="bar" data-tile="1" data-w="${w}" data-d="${d}" style="animation-delay:${((numWeeks - 1 - w) * 0.012).toFixed(3)}s">` +
             `<polygon points="${left} ${bottom} ${bBottom} ${bLeft}" fill="${shade.left}" />` +
             `<polygon points="${bottom} ${right} ${bRight} ${bBottom}" fill="${shade.right}" />` +
             `<polygon points="${top} ${right} ${bottom} ${left}" fill="${shade.top}" />` +
@@ -587,26 +595,26 @@ export function generateCitySvg(weeks, totalContributions) {
   `;
 
   const body = `
-    <rect x="0.5" y="0.5" width="887" height="359" rx="20" fill="${COLORS.card}" stroke="${COLORS.borderCard}" stroke-width="1" />
-    <text x="28" y="34" class="mono" font-family="${FONTS.mono}" font-size="11" font-weight="500" letter-spacing="0.16em" fill="${COLORS.accText}">CONTRIBUTION CITY</text>
+    <rect x="0.5" y="0.5" width="887" height="703" rx="20" fill="${COLORS.card}" stroke="${COLORS.borderCard}" stroke-width="1" />
+    <text x="28" y="34" class="mono" font-family="${FONTS.mono}" font-size="11.5" font-weight="500" letter-spacing="0.16em" fill="${COLORS.accText}">CONTRIBUTION CITY</text>
     <text x="860" y="34" text-anchor="end" class="mono" font-family="${FONTS.mono}" font-size="11.5" font-weight="500" fill="${COLORS.soft}">${totalContributions} PUBLIC CONTRIBUTIONS · LAST 12 MONTHS</text>
     ${prisms.join("\n    ")}
     ${monthLabels.join("\n    ")}
-    <text x="28" y="340" class="mono" font-family="${FONTS.mono}" font-size="10.5" font-weight="500" fill="${COLORS.muted}">LESS</text>
+    <text x="28" y="684" class="mono" font-family="${FONTS.mono}" font-size="11" font-weight="500" fill="${COLORS.muted}">LESS</text>
     ${faces
       .map(
         (f, i) =>
-          `<rect x="${66 + i * 16}" y="330" width="11" height="11" rx="3" fill="${f.top}" />`,
+          `<rect x="${70 + i * 17}" y="674" width="12" height="12" rx="3" fill="${f.top}" />`,
       )
       .join("")}
-    <text x="152" y="340" class="mono" font-family="${FONTS.mono}" font-size="10.5" font-weight="500" fill="${COLORS.muted}">MORE</text>
+    <text x="160" y="684" class="mono" font-family="${FONTS.mono}" font-size="11" font-weight="500" fill="${COLORS.muted}">MORE</text>
   `;
 
   return svgShell({
     width: 888,
-    height: 360,
+    height: 704,
     title: "Contribution city",
-    desc: `${totalContributions} public contributions over the last 12 months rendered as a true isometric city in five flame-orange tones.`,
+    desc: `${totalContributions} public contributions over the last 12 months rendered as a true 30-degree isometric city in five flame-orange tones.`,
     styles,
     body,
   });

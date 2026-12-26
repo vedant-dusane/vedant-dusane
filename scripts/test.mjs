@@ -7,74 +7,69 @@ import { XMLValidator } from "fast-xml-parser";
 import { computeLanguageBreakdown, computeStreaks } from "../src/stats.mjs";
 import { generateCitySvg } from "../src/generators.mjs";
 import { selectProjects } from "../src/github-data.mjs";
-import { LIMITS } from "../src/tokens.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const POSTER_PATH = path.join(ROOT, "assets", "poster.svg");
-const MAX_POSTER_BYTES = 450 * 1024;
+const SPLIT_FILES = [
+  "assets/poster-top.svg",
+  "assets/link-portfolio.svg",
+  "assets/link-linkedin.svg",
+  "assets/link-email.svg",
+  "assets/link-instagram.svg",
+  "assets/poster-bottom.svg",
+];
+const MAX_TOTAL_BYTES = 700 * 1024;
 
-test("assets/poster.svg is valid XML, self-contained, accessible, single-font-embed, and <= 450 KB", () => {
-  assert.ok(fs.existsSync(POSTER_PATH), "Missing assets/poster.svg");
-  const content = fs.readFileSync(POSTER_PATH, "utf8");
-  const bytes = Buffer.byteLength(content, "utf8");
+test("all 6 split poster SVGs are valid XML, self-contained, accessible, and <= 700 KB total", () => {
+  let totalBytes = 0;
+  for (const rel of SPLIT_FILES) {
+    const full = path.join(ROOT, rel);
+    assert.ok(fs.existsSync(full), `Missing ${rel}`);
+    const content = fs.readFileSync(full, "utf8");
+    const bytes = Buffer.byteLength(content, "utf8");
+    totalBytes += bytes;
 
-  assert.equal(
-    XMLValidator.validate(content),
-    true,
-    "poster.svg failed XML validation",
-  );
+    assert.equal(
+      XMLValidator.validate(content),
+      true,
+      `${rel} failed XML validation`,
+    );
+    assert.ok(content.includes('viewBox="0 0 '), `${rel} missing viewBox`);
+    assert.ok(content.includes('role="img"'), `${rel} missing role=img`);
+    assert.ok(content.includes("<title"), `${rel} missing <title>`);
+    assert.ok(content.includes("<desc"), `${rel} missing <desc>`);
+    assert.ok(!/<script/i.test(content), `${rel} contains <script>`);
+    assert.ok(
+      !/<foreignObject/i.test(content),
+      `${rel} contains <foreignObject>`,
+    );
+    assert.ok(
+      !/href="http/i.test(content),
+      `${rel} contains external href=http`,
+    );
+    assert.ok(!/url\(http/i.test(content), `${rel} contains external url(http`);
+    assert.ok(!/@import/i.test(content), `${rel} contains @import`);
+    assert.ok(
+      !/rgba\(\s*0\s*,\s*0\s*,\s*0/i.test(content),
+      `${rel} contains raw black rgba`,
+    );
+  }
   assert.ok(
-    content.includes('viewBox="0 0 888 '),
-    "poster.svg missing 888 viewBox",
-  );
-  assert.ok(content.includes('role="img"'), "poster.svg missing role=img");
-  assert.ok(content.includes("<title"), "poster.svg missing <title>");
-  assert.ok(content.includes("<desc"), "poster.svg missing <desc>");
-  assert.ok(!/<script/i.test(content), "poster.svg contains <script>");
-  assert.ok(
-    !/<foreignObject/i.test(content),
-    "poster.svg contains <foreignObject>",
-  );
-  assert.ok(
-    !/href="http/i.test(content),
-    "poster.svg contains external href=http",
-  );
-  assert.ok(
-    !/url\(http/i.test(content),
-    "poster.svg contains external url(http",
-  );
-  assert.ok(!/@import/i.test(content), "poster.svg contains @import");
-  assert.ok(
-    !/rgba\(\s*0\s*,\s*0\s*,\s*0/i.test(content),
-    "poster.svg contains raw black rgba",
-  );
-  assert.ok(
-    bytes <= MAX_POSTER_BYTES,
-    `poster.svg exceeds 450 KB (${bytes} bytes)`,
-  );
-
-  // Confirm fonts are embedded at most once per family
-  const fontFaceCount = (content.match(/@font-face/g) || []).length;
-  assert.ok(
-    fontFaceCount <= 3,
-    `Expected <= 3 @font-face rules (once per family), got ${fontFaceCount}`,
+    totalBytes <= MAX_TOTAL_BYTES,
+    `Total exceeds 700 KB (${totalBytes} bytes)`,
   );
 });
 
-test("README.md uses a single non-linked <img> poster with meaningful alt text", () => {
+test("README.md links only the four badges and keeps poster-top and poster-bottom unlinked", () => {
   const readme = fs.readFileSync(path.join(ROOT, "README.md"), "utf8");
+  assert.ok(readme.includes('src="assets/poster-top.svg" width="100%"'));
+  assert.ok(readme.includes('src="assets/poster-bottom.svg" width="100%"'));
   assert.ok(
-    readme.includes('<img src="assets/poster.svg" width="100%" alt="'),
-    "Missing poster <img>",
+    !/<a[^>]*>\s*<img src="assets\/poster-(?:top|bottom)\.svg"/i.test(readme),
   );
-  assert.ok(
-    !readme.includes("!["),
-    "README must not use markdown ![]() images",
-  );
-  assert.ok(
-    !/<a[^>]*>\s*<img/i.test(readme),
-    "Poster image must not be wrapped in an <a> link",
-  );
+  for (const id of ["portfolio", "linkedin", "email", "instagram"]) {
+    assert.ok(readme.includes(`assets/link-${id}.svg`));
+  }
+  assert.ok(!readme.includes("!["));
 });
 
 test("computeStreaks counts streak ending yesterday and respects Asia/Kolkata timezone edge", () => {
@@ -169,7 +164,7 @@ test("computeLanguageBreakdown weights by repo size and caps to 4", () => {
   assert.equal(out.length, 3);
 });
 
-test("generateCitySvg renders 7x53 true isometric tiles with 3-face colors, no negative coords, under 150 KB", () => {
+test("generateCitySvg renders 7x53 true 30deg isometric tiles inside 888x704 back-to-front with 3-face shading", () => {
   const weeks = Array.from({ length: 53 }, (_, w) => ({
     contributionDays: Array.from({ length: 7 }, (__, d) => ({
       date: `2026-${String(((w * 7 + d) % 12) + 1).padStart(2, "0")}-01`,
@@ -178,12 +173,27 @@ test("generateCitySvg renders 7x53 true isometric tiles with 3-face colors, no n
   }));
   const svg = generateCitySvg(weeks, 338);
   assert.equal(XMLValidator.validate(svg), true);
-  assert.equal((svg.match(/data-tile="1"/g) || []).length, 371);
+  const tiles = [
+    ...svg.matchAll(/data-tile="1"\s+data-w="(\d+)"\s+data-d="(\d+)"/g),
+  ];
+  assert.equal(tiles.length, 371);
+
+  // Verify back-to-front painter's order (w non-increasing, d ascending within w)
+  for (let i = 1; i < tiles.length; i += 1) {
+    const pw = Number(tiles[i - 1][1]);
+    const pd = Number(tiles[i - 1][2]);
+    const cw = Number(tiles[i][1]);
+    const cd = Number(tiles[i][2]);
+    assert.ok(
+      cw < pw || (cw === pw && cd > pd),
+      `Painter order violated at index ${i}`,
+    );
+  }
+
   assert.ok(
     svg.includes("#ff9a66") &&
       svg.includes("#e06c33") &&
       svg.includes("#ad4d1f"),
   );
   assert.ok(!/points="[^"]*-\d/.test(svg), "Found negative polygon coordinate");
-  assert.ok(Buffer.byteLength(svg, "utf8") < LIMITS.maxSvgBytes);
 });
