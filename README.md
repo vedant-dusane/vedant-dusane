@@ -28,6 +28,16 @@ Information Technology student passionate about full-stack development, AI-power
 ## Pinned projects
 
 <!-- PROJECTS:START -->
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/vedant-dusane/FarmTrack"><img src="./assets/projects/farmtrack.svg" alt="FarmTrack: A curated, zero-leakage 15-class Indian cattle & buffalo breed dataset with automated pipelines and federated learning client splits." width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/vedant-dusane/LedgerX"><img src="./assets/projects/ledgerx.svg" alt="LedgerX: LedgerX is a personal finance management application built with React, Node.js, and Upstash Redis. It brings everyday financial tracking into one place without trying to turn a simple ledger into an overly complicated financial platform." width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/vedant-dusane/PathWise"><img src="./assets/projects/pathwise.svg" alt="PathWise: PathWise is an offline-first Progressive Web App (PWA) that runs almost entirely on the student's device." width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/vedant-dusane/Smart-Clinic"><img src="./assets/projects/smart-clinic.svg" alt="Smart-Clinic: A full-stack clinic management platform built with Spring Boot, MySQL, and MongoDB. Manage doctors, book appointments, and handle prescriptions — all in one place." width="100%" /></a></td>
+  </tr>
+</table>
 <!-- PROJECTS:END -->
 
 ## Activity
