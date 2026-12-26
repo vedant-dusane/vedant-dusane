@@ -9,7 +9,7 @@ import { computeLanguageBreakdown, computeStreaks } from "../src/stats.mjs";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ASSETS_DIR = path.join(ROOT, "assets");
 const CACHE_PATH = path.join(ASSETS_DIR, "cache.json");
-const MAX_TOTAL_BYTES = 700 * 1024;
+const MAX_TOTAL_BYTES = 800 * 1024;
 
 function replaceBlock(doc, name, inner) {
   const start = `<!-- ${name}:START -->`;
@@ -85,23 +85,29 @@ async function main() {
     );
   }
 
-  const { posterTop, linkBadges, posterBottom } = composePosterSplit({
-    config,
-    avatarDataUri,
-    projects: cache.projects,
-    languages: cache.languages,
-    streak: cache.streak,
-    weeks: cache.weeks,
-  });
+  const { posterTop, linkBadges, posterBottomA, projectCards, posterBottomB } =
+    composePosterSplit({
+      config,
+      avatarDataUri,
+      projects: cache.projects,
+      languages: cache.languages,
+      streak: cache.streak,
+      weeks: cache.weeks,
+    });
 
   const outputs = [
     ["assets/poster-top.svg", posterTop],
     ...Object.entries(linkBadges).map(([name, svg]) => [`assets/${name}`, svg]),
-    ["assets/poster-bottom.svg", posterBottom],
+    ["assets/poster-bottom-a.svg", posterBottomA],
+    ...Object.entries(projectCards).map(([name, svg]) => [
+      `assets/${name}`,
+      svg,
+    ]),
+    ["assets/poster-bottom-b.svg", posterBottomB],
   ];
 
   let totalBytes = 0;
-  console.log("\n=== Split poster asset sizes ===");
+  console.log("\n=== P28 split poster asset sizes ===");
   for (const [rel, svg] of outputs) {
     fs.writeFileSync(path.join(ROOT, rel), svg, "utf8");
     const bytes = Buffer.byteLength(svg, "utf8");
@@ -114,15 +120,8 @@ async function main() {
   );
 
   const topAlt = `${config.name} (@${config.handle}) — ${config.roles.join(", ")}`;
-  const bottomAlt = [
-    `Tech stack: ${config.stack.map((s) => s.name).join(", ")}`,
-    cache.projects.length > 0
-      ? `Pinned projects: ${cache.projects.map((p) => p.name).join(", ")}`
-      : null,
-    `Public contributions: ${cache.streak.total} in the last 12 months`,
-  ]
-    .filter(Boolean)
-    .join(" — ");
+  const bottomAAlt = `Quick intro terminal and tech stack: ${config.stack.map((s) => s.name).join(", ")}`;
+  const bottomBAlt = `Activity: languages, streak, and ${cache.streak.total} public contributions in the last 12 months`;
 
   const linksRow =
     `<a href="${config.links.portfolio}"><img src="assets/link-portfolio.svg" width="25%" alt="Portfolio" /></a>` +
@@ -130,12 +129,19 @@ async function main() {
     `<a href="mailto:${config.links.email}"><img src="assets/link-email.svg" width="25%" alt="Email" /></a>` +
     `<a href="${config.links.instagram}"><img src="assets/link-instagram.svg" width="24.9%" alt="Instagram" /></a>`;
 
-  const projectLinksLine =
-    cache.projects.length > 0
-      ? cache.projects
-          .map((p) => `<a href="${p.url}">${p.name}</a>`)
-          .join(" · ")
-      : `<a href="https://github.com/vedant-dusane?tab=repositories">GitHub Repositories</a>`;
+  const visibleProjects = cache.projects.slice(0, 4);
+  const projectRows = [];
+  for (let i = 0; i < visibleProjects.length; i += 2) {
+    const pair = visibleProjects.slice(i, i + 2);
+    const rowHtml = pair
+      .map((p, j) => {
+        const slot = i + j + 1;
+        const w = j === 0 ? "50%" : "49.9%";
+        return `<a href="${p.url}"><img src="assets/project-${slot}.svg" width="${w}" alt="${p.name}: ${p.description}" /></a>`;
+      })
+      .join("");
+    projectRows.push(rowHtml);
+  }
 
   let readme = fs.readFileSync(path.join(ROOT, "README.template.md"), "utf8");
   readme = replaceBlock(
@@ -146,10 +152,15 @@ async function main() {
   readme = replaceBlock(readme, "LINKS_ROW", linksRow);
   readme = replaceBlock(
     readme,
-    "POSTER_BOTTOM",
-    `<img src="assets/poster-bottom.svg" width="100%" alt="${bottomAlt}" />`,
+    "POSTER_BOTTOM_A",
+    `<img src="assets/poster-bottom-a.svg" width="100%" alt="${bottomAAlt}" />`,
   );
-  readme = replaceBlock(readme, "PROJECT_LINKS", projectLinksLine);
+  readme = replaceBlock(readme, "PROJECT_CARDS", projectRows.join("\n"));
+  readme = replaceBlock(
+    readme,
+    "POSTER_BOTTOM_B",
+    `<img src="assets/poster-bottom-b.svg" width="100%" alt="${bottomBAlt}" />`,
+  );
   readme = replaceBlock(readme, "INTRO", config.intro);
   fs.writeFileSync(path.join(ROOT, "README.md"), readme, "utf8");
 }

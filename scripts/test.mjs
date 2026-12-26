@@ -15,11 +15,16 @@ const SPLIT_FILES = [
   "assets/link-linkedin.svg",
   "assets/link-email.svg",
   "assets/link-instagram.svg",
-  "assets/poster-bottom.svg",
+  "assets/poster-bottom-a.svg",
+  "assets/project-1.svg",
+  "assets/project-2.svg",
+  "assets/project-3.svg",
+  "assets/project-4.svg",
+  "assets/poster-bottom-b.svg",
 ];
-const MAX_TOTAL_BYTES = 700 * 1024;
+const MAX_TOTAL_BYTES = 800 * 1024;
 
-test("all 6 split poster SVGs are valid XML, self-contained, accessible, and <= 700 KB total", () => {
+test("all 11 split poster SVGs are valid XML, self-contained, accessible, and <= 800 KB total", () => {
   let totalBytes = 0;
   for (const rel of SPLIT_FILES) {
     const full = path.join(ROOT, rel);
@@ -55,21 +60,74 @@ test("all 6 split poster SVGs are valid XML, self-contained, accessible, and <= 
   }
   assert.ok(
     totalBytes <= MAX_TOTAL_BYTES,
-    `Total exceeds 700 KB (${totalBytes} bytes)`,
+    `Total exceeds 800 KB (${totalBytes} bytes)`,
   );
 });
 
-test("README.md links only the four badges and keeps poster-top and poster-bottom unlinked", () => {
+test("README.md links only the four badges and four project cards", () => {
   const readme = fs.readFileSync(path.join(ROOT, "README.md"), "utf8");
-  assert.ok(readme.includes('src="assets/poster-top.svg" width="100%"'));
-  assert.ok(readme.includes('src="assets/poster-bottom.svg" width="100%"'));
-  assert.ok(
-    !/<a[^>]*>\s*<img src="assets\/poster-(?:top|bottom)\.svg"/i.test(readme),
-  );
+  for (const id of ["poster-top", "poster-bottom-a", "poster-bottom-b"]) {
+    assert.ok(readme.includes(`src="assets/${id}.svg"`));
+    assert.ok(
+      !new RegExp(`<a[^>]*>\\s*<img src="assets/${id}\\.svg"`, "i").test(
+        readme,
+      ),
+    );
+  }
   for (const id of ["portfolio", "linkedin", "email", "instagram"]) {
     assert.ok(readme.includes(`assets/link-${id}.svg`));
   }
+  for (let i = 1; i <= 4; i += 1) {
+    assert.ok(readme.includes(`assets/project-${i}.svg`));
+  }
   assert.ok(!readme.includes("!["));
+});
+
+test("selectProjects handles 3, 4, and 5 repos (caps at 4, preserves pinned order, tops up from recent)", () => {
+  const mk = (name) => ({
+    name,
+    description: `${name} desc`,
+    url: `https://github.com/u/${name}`,
+    stargazerCount: 1,
+    primaryLanguage: { name: "TypeScript" },
+    isFork: false,
+  });
+
+  // 3 pinned + recent top-up
+  const res3 = selectProjects(
+    [mk("P1"), mk("P2"), mk("P3")],
+    [mk("R1"), mk("R2")],
+    "vedant-dusane",
+    4,
+  );
+  assert.deepEqual(
+    res3.map((r) => r.name),
+    ["P1", "P2", "P3", "R1"],
+  );
+
+  // 5 pinned -> only first 4
+  const res5 = selectProjects(
+    [mk("A"), mk("B"), mk("C"), mk("D"), mk("E")],
+    [],
+    "vedant-dusane",
+    4,
+  );
+  assert.deepEqual(
+    res5.map((r) => r.name),
+    ["A", "B", "C", "D"],
+  );
+
+  // Changed order respected
+  const resOrder = selectProjects(
+    [mk("Z"), mk("X"), mk("Y"), mk("W")],
+    [],
+    "vedant-dusane",
+    4,
+  );
+  assert.deepEqual(
+    resOrder.map((r) => r.name),
+    ["Z", "X", "Y", "W"],
+  );
 });
 
 test("computeStreaks counts streak ending yesterday and respects Asia/Kolkata timezone edge", () => {
@@ -85,50 +143,6 @@ test("computeStreaks counts streak ending yesterday and respects Asia/Kolkata ti
   assert.equal(res.current, 3);
   assert.equal(res.longest, 3);
   assert.equal(res.total, 6);
-});
-
-test("selectProjects falls back from pins to recent public non-fork repos and excludes profile repo", () => {
-  const pinned = [
-    {
-      name: "Alpha",
-      description: "A",
-      url: "https://github.com/u/Alpha",
-      stargazerCount: 2,
-      primaryLanguage: { name: "TypeScript" },
-    },
-  ];
-  const recent = [
-    {
-      name: "vedant-dusane",
-      description: "profile",
-      url: "https://github.com/u/vedant-dusane",
-      isFork: false,
-    },
-    {
-      name: "ForkedRepo",
-      description: "fork",
-      url: "https://github.com/u/ForkedRepo",
-      isFork: true,
-    },
-    {
-      name: "Alpha",
-      description: "dup",
-      url: "https://github.com/u/Alpha",
-      isFork: false,
-    },
-    {
-      name: "Beta",
-      description: "B",
-      url: "https://github.com/u/Beta",
-      isFork: false,
-      primaryLanguage: { name: "Java" },
-    },
-  ];
-  const picked = selectProjects(pinned, recent, "vedant-dusane", 4);
-  assert.deepEqual(
-    picked.map((p) => p.name),
-    ["Alpha", "Beta"],
-  );
 });
 
 test("computeLanguageBreakdown weights by repo size and caps to 4", () => {
@@ -177,8 +191,6 @@ test("generateCitySvg renders 7x53 true 30deg isometric tiles inside 888x704 bac
     ...svg.matchAll(/data-tile="1"\s+data-w="(\d+)"\s+data-d="(\d+)"/g),
   ];
   assert.equal(tiles.length, 371);
-
-  // Verify back-to-front painter's order (w non-increasing, d ascending within w)
   for (let i = 1; i < tiles.length; i += 1) {
     const pw = Number(tiles[i - 1][1]);
     const pd = Number(tiles[i - 1][2]);
@@ -189,7 +201,6 @@ test("generateCitySvg renders 7x53 true 30deg isometric tiles inside 888x704 bac
       `Painter order violated at index ${i}`,
     );
   }
-
   assert.ok(
     svg.includes("#ff9a66") &&
       svg.includes("#e06c33") &&

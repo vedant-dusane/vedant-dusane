@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="888" height="378" viewBox="0 0 888 378" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="380" viewBox="0 0 888 380" role="img" aria-labelledby="title desc">
   <title id="title">Vedant Dusane banner and roles</title>
   <desc id="desc">Vedant Dusane — full-stack developer, information technology student, open to collaborate</desc>
-  <defs><clipPath id="topClip"><path d="M 22 0.5 H 866 A 21.5 21.5 0 0 1 887.5 22 V 378 H 0.5 V 22 A 21.5 21.5 0 0 1 22 0.5 Z" /></clipPath><radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+  <defs><clipPath id="topClip"><path d="M 22 0.5 H 866 A 21.5 21.5 0 0 1 887.5 22 V 380 H 0.5 V 22 A 21.5 21.5 0 0 1 22 0.5 Z" /></clipPath><radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#34127a" stop-opacity="0.920" /><stop offset="14%" stop-color="#34127a" stop-opacity="0.846" /><stop offset="28%" stop-color="#34127a" stop-opacity="0.681" /><stop offset="42%" stop-color="#34127a" stop-opacity="0.478" /><stop offset="56%" stop-color="#34127a" stop-opacity="0.294" /><stop offset="70%" stop-color="#34127a" stop-opacity="0.147" /><stop offset="84%" stop-color="#34127a" stop-opacity="0.046" /><stop offset="100%" stop-color="#34127a" stop-opacity="0.000" />
     </radialGradient>
     <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
@@ -61,7 +61,7 @@
   </style>
   
       <g clip-path="url(#topClip)">
-        <rect x="0" y="0" width="888" height="378" fill="#070309" />
+        <rect x="0" y="0" width="888" height="380" fill="#070309" />
         <g transform="translate(24, 20) scale(0.8750)"><g clip-path="url(#cardClip)">
       <rect x="0" y="0" width="960" height="340" fill="#070309" />
       <rect x="0" y="0" width="960" height="340" fill="url(#gridPat)" mask="url(#gridMask)" />
@@ -146,6 +146,6 @@
   <text class="role-text mono" x="480" y="30" text-anchor="middle" style="opacity:0; animation: roleFade 10.5s ease-in-out 7.0s infinite;">&gt; open to collaborate</text>
     <rect class="cursor" x="920" y="16" width="8" height="16" rx="2" fill="#ff8a52" /></g>
       </g>
-      <path d="M 0.5 378 V 22 A 21.5 21.5 0 0 1 22 0.5 H 866 A 21.5 21.5 0 0 1 887.5 22 V 378" fill="none" stroke="rgba(244, 234, 223, 0.12)" stroke-width="1" />
+      <path d="M 0.5 380 V 22 A 21.5 21.5 0 0 1 22 0.5 H 866 A 21.5 21.5 0 0 1 887.5 22 V 380" fill="none" stroke="rgba(244, 234, 223, 0.12)" stroke-width="1" />
     
 </svg>

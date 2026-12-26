@@ -45,7 +45,7 @@ function sectionLabel(eyebrow, title, y) {
 
 function makeLinkBadgeSvg(label, variant, sideBorder) {
   const width = 222;
-  const height = 64;
+  const height = 66; // +2px baseline pad
   const isPrimary = variant === "primary";
   const bg = isPrimary ? COLORS.acc : COLORS.card;
   const fg = isPrimary ? COLORS.accInk : COLORS.text;
@@ -82,6 +82,42 @@ function makeLinkBadgeSvg(label, variant, sideBorder) {
   });
 }
 
+function makeProjectSlotSvg(project, slotIndex, sideBorder) {
+  const width = 444;
+  const height = 166; // includes vertical spacing + 2px baseline pad
+  const cardW = 412;
+  const cardScale = cardW / 432;
+  const x = sideBorder === "left" ? 24 : 8;
+  const y = 6;
+  const fontCss = buildFontFaceCss(["display"]);
+  const inner = project
+    ? extractSvgParts(generateProjectCardSvg(project, slotIndex === 0)).body
+    : "";
+
+  const leftLine =
+    sideBorder === "left"
+      ? `<line x1="0.5" y1="0" x2="0.5" y2="${height}" stroke="${COLORS.borderCard}" stroke-width="1" />`
+      : "";
+  const rightLine =
+    sideBorder === "right"
+      ? `<line x1="${width - 0.5}" y1="0" x2="${width - 0.5}" y2="${height}" stroke="${COLORS.borderCard}" stroke-width="1" />`
+      : "";
+
+  return svgShell({
+    width,
+    height,
+    title: project ? project.name : `Project ${slotIndex + 1}`,
+    desc: project ? project.description : "Repository slot",
+    styles: fontCss,
+    body: `
+      <rect x="0" y="0" width="${width}" height="${height}" fill="${COLORS.bg}" />
+      ${leftLine}
+      ${rightLine}
+      <g transform="translate(${x}, ${y}) scale(${cardScale.toFixed(4)})">${inner}</g>
+    `,
+  });
+}
+
 export function composePosterSplit({
   config,
   avatarDataUri,
@@ -95,12 +131,12 @@ export function composePosterSplit({
   const innerW = width - padX * 2; // 840
   const bannerScale = innerW / 960;
 
-  // ── 1. poster-top.svg (banner + roles, open bottom) ──
+  // ── 1. poster-top.svg (banner + roles, open bottom + 2px pad) ──
   const yBanner = 20;
   const hBanner = Math.round(340 * bannerScale); // 298
   const yRoles = yBanner + hBanner + 14;
   const hRoles = Math.round(48 * bannerScale); // 42
-  const topHeight = yRoles + hRoles + 4;
+  const topHeight = yRoles + hRoles + 6;
 
   const banner = extractSvgParts(generateBannerSvg(config, avatarDataUri));
   const roles = extractSvgParts(generateRolesSvg(config));
@@ -134,7 +170,7 @@ export function composePosterSplit({
     "link-instagram.svg": makeLinkBadgeSvg("Instagram", "dark", "right"),
   };
 
-  // ── 3. poster-bottom.svg (terminal, stack, projects, activity, big city, footer) ──
+  // ── 3. poster-bottom-a.svg (terminal + stack + "03 / SELECTED WORK" heading) ──
   const yTermLabel = 24;
   const yTerm = yTermLabel + 52;
   const hTerm = Math.round(226 * (innerW / 888));
@@ -144,27 +180,53 @@ export function composePosterSplit({
   const hStack = Math.round(136 * (innerW / 888));
 
   const yProjLabel = yStack + hStack + 28;
-  const yProj = yProjLabel + 52;
-  const projRows = Math.max(1, Math.ceil(Math.min(projects.length, 4) / 2));
-  const cardW = 412;
-  const cardScale = cardW / 432;
-  const cardH = Math.round(156 * cardScale);
-  const projBlockH =
-    projects.length > 0 ? projRows * cardH + (projRows - 1) * 16 : 0;
-
-  const yActLabel =
-    (projects.length > 0 ? yProj + projBlockH : yProjLabel) + 28;
-  const yAct = yActLabel + 52;
-  const actH = Math.round(168 * cardScale);
-
-  const yCity = yAct + actH + 16;
-  const hCity = Math.round(704 * (innerW / 888));
-
-  const yFooter = yCity + hCity + 28;
-  const bottomHeight = yFooter + 42;
+  const bottomAHeight = yProjLabel + 54;
 
   const terminal = extractSvgParts(generateTerminalSvg(config));
   const stack = extractSvgParts(generateStackSvg(config));
+  const botAFontCss = buildFontFaceCss(["display", "sans", "mono"]);
+
+  const posterBottomA = svgShell({
+    width,
+    height: bottomAHeight,
+    title: `${config.name} — intro, stack, and selected work heading`,
+    desc: `Stack: ${config.stack.map((s) => s.name).join(", ")}.`,
+    styles: `${botAFontCss}\n${terminal.styles}`,
+    body: `
+      <rect x="0" y="0" width="${width}" height="${bottomAHeight}" fill="${COLORS.bg}" />
+      <line x1="0.5" y1="0" x2="0.5" y2="${bottomAHeight}" stroke="${COLORS.borderCard}" stroke-width="1" />
+      <line x1="${width - 0.5}" y1="0" x2="${width - 0.5}" y2="${bottomAHeight}" stroke="${COLORS.borderCard}" stroke-width="1" />
+      ${sectionLabel("01 / HELLO, WORLD", "Quick intro", yTermLabel)}
+      <g transform="translate(${padX}, ${yTerm}) scale(${(innerW / 888).toFixed(4)})">${terminal.body}</g>
+      ${sectionLabel("02 / TECH STACK", "What I build with", yStackLabel)}
+      <g transform="translate(${padX}, ${yStack}) scale(${(innerW / 888).toFixed(4)})">${stack.body}</g>
+      ${sectionLabel("03 / SELECTED WORK", "Pinned projects", yProjLabel)}
+    `,
+  });
+
+  // ── 4. four slot-based clickable project cards ──
+  const projectCards = {};
+  const visibleProjects = projects.slice(0, 4);
+  for (let i = 0; i < visibleProjects.length; i += 1) {
+    const side = i % 2 === 0 ? "left" : "right";
+    projectCards[`project-${i + 1}.svg`] = makeProjectSlotSvg(
+      visibleProjects[i],
+      i,
+      side,
+    );
+  }
+
+  // ── 5. poster-bottom-b.svg (activity: languages + streak + big city + footer) ──
+  const cardW = 412;
+  const cardScale = cardW / 432;
+  const yActLabel = 24;
+  const yAct = yActLabel + 52;
+  const actH = Math.round(168 * cardScale);
+  const yCity = yAct + actH + 16;
+  const hCity = Math.round(704 * (innerW / 888));
+  const yFooter = yCity + hCity + 28;
+  const bottomBHeight = yFooter + 42;
+
   const langParts = extractSvgParts(
     generateLanguagesSvg(
       languages.length > 0
@@ -174,43 +236,21 @@ export function composePosterSplit({
   );
   const streakParts = extractSvgParts(generateStreakSvg(streak));
   const cityParts = extractSvgParts(generateCitySvg(weeks, streak.total));
+  const botBFontCss = buildFontFaceCss(["display", "mono"]);
 
-  const projectEls = projects
-    .slice(0, 4)
-    .map((p, idx) => {
-      const col = idx % 2;
-      const row = Math.floor(idx / 2);
-      const x = padX + col * (cardW + 16);
-      const y = yProj + row * (cardH + 16);
-      const pSvg = extractSvgParts(generateProjectCardSvg(p, idx === 0));
-      return `<g transform="translate(${x}, ${y}) scale(${cardScale.toFixed(4)})">${pSvg.body}</g>`;
-    })
-    .join("\n  ");
+  const botPath = `M 0.5 0 H ${width - 0.5} V ${bottomBHeight - 22} A 21.5 21.5 0 0 1 ${width - 22} ${bottomBHeight - 0.5} H 22 A 21.5 21.5 0 0 1 0.5 ${bottomBHeight - 22} Z`;
+  const botBorder = `M 0.5 0 V ${bottomBHeight - 22} A 21.5 21.5 0 0 0 22 ${bottomBHeight - 0.5} H ${width - 22} A 21.5 21.5 0 0 0 ${width - 0.5} ${bottomBHeight - 22} V 0`;
 
-  const projectSection =
-    projects.length > 0
-      ? `${sectionLabel("03 / SELECTED WORK", "Pinned projects", yProjLabel)}\n  ${projectEls}`
-      : "";
-
-  const bottomFontCss = buildFontFaceCss(["display", "sans", "mono"]);
-  const botPath = `M 0.5 0 H ${width - 0.5} V ${bottomHeight - 22} A 21.5 21.5 0 0 1 ${width - 22} ${bottomHeight - 0.5} H 22 A 21.5 21.5 0 0 1 0.5 ${bottomHeight - 22} Z`;
-  const botBorder = `M 0.5 0 V ${bottomHeight - 22} A 21.5 21.5 0 0 0 22 ${bottomHeight - 0.5} H ${width - 22} A 21.5 21.5 0 0 0 ${width - 0.5} ${bottomHeight - 22} V 0`;
-
-  const posterBottom = svgShell({
+  const posterBottomB = svgShell({
     width,
-    height: bottomHeight,
-    title: `${config.name} — intro, stack, projects, and activity`,
-    desc: `Stack: ${config.stack.map((s) => s.name).join(", ")}. Projects: ${projects.map((p) => p.name).join(", ")}. Public contributions: ${streak.total}.`,
-    defs: `<clipPath id="botClip"><path d="${botPath}" /></clipPath>${langParts.defs}`,
-    styles: `${bottomFontCss}\n${terminal.styles}\n${cityParts.styles}`,
+    height: bottomBHeight,
+    title: `${config.name} — activity, streak, and contribution city`,
+    desc: `Public contributions: ${streak.total} in the last 12 months.`,
+    defs: `<clipPath id="botBClip"><path d="${botPath}" /></clipPath>${langParts.defs}`,
+    styles: `${botBFontCss}\n${cityParts.styles}`,
     body: `
-      <g clip-path="url(#botClip)">
-        <rect x="0" y="0" width="${width}" height="${bottomHeight}" fill="${COLORS.bg}" />
-        ${sectionLabel("01 / HELLO, WORLD", "Quick intro", yTermLabel)}
-        <g transform="translate(${padX}, ${yTerm}) scale(${(innerW / 888).toFixed(4)})">${terminal.body}</g>
-        ${sectionLabel("02 / TECH STACK", "What I build with", yStackLabel)}
-        <g transform="translate(${padX}, ${yStack}) scale(${(innerW / 888).toFixed(4)})">${stack.body}</g>
-        ${projectSection}
+      <g clip-path="url(#botBClip)">
+        <rect x="0" y="0" width="${width}" height="${bottomBHeight}" fill="${COLORS.bg}" />
         ${sectionLabel("04 / ACTIVITY", "Languages, streak & city", yActLabel)}
         <g transform="translate(${padX}, ${yAct}) scale(${cardScale.toFixed(4)})">${langParts.body}</g>
         <g transform="translate(${padX + cardW + 16}, ${yAct}) scale(${cardScale.toFixed(4)})">${streakParts.body}</g>
@@ -222,5 +262,5 @@ export function composePosterSplit({
     `,
   });
 
-  return { posterTop, linkBadges, posterBottom };
+  return { posterTop, linkBadges, posterBottomA, projectCards, posterBottomB };
 }
