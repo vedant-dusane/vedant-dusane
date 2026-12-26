@@ -115,7 +115,9 @@ async function main() {
 
   const projectLinksLine =
     cache.projects.length > 0
-      ? cache.projects.map((p) => `<a href="${p.url}">${p.name}</a>`).join(" · ")
+      ? cache.projects
+          .map((p) => `<a href="${p.url}">${p.name}</a>`)
+          .join(" · ")
       : `<a href="https://github.com/vedant-dusane?tab=repositories">GitHub Repositories</a>`;
 
   let readme = fs.readFileSync(path.join(ROOT, "README.template.md"), "utf8");
