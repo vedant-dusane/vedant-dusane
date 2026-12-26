@@ -13,7 +13,7 @@
 <a href="https://github.com/vedant-dusane/PathWise"><img src="assets/project-3.svg" width="50%" alt="PathWise: PathWise is an offline-first Progressive Web App (PWA) that runs almost entirely on the student's device." /></a><a href="https://github.com/vedant-dusane/Smart-Clinic"><img src="assets/project-4.svg" width="49.9%" alt="Smart-Clinic: A full-stack clinic management platform built with Spring Boot, MySQL, and MongoDB. Manage doctors, book appointments, and handle prescriptions — all in one place." /></a>
 <!-- PROJECT_CARDS:END -->
 <!-- POSTER_BOTTOM_B:START -->
-<img src="assets/poster-bottom-b.svg" width="100%" alt="Activity: languages, streak, and 410 public contributions in the last 12 months" />
+<img src="assets/poster-bottom-b.svg" width="100%" alt="Activity: languages, streak, and 417 public contributions in the last 12 months" />
 <!-- POSTER_BOTTOM_B:END -->
 </div>
 

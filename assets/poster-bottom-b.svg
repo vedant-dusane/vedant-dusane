@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="888" height="988" viewBox="0 0 888 988" role="img" aria-labelledby="title desc">
   <title id="title">Vedant Dusane — activity, streak, and contribution city</title>
-  <desc id="desc">Public contributions: 410 in the last 12 months.</desc>
+  <desc id="desc">Public contributions: 417 in the last 12 months.</desc>
   <defs><clipPath id="botBClip"><path d="M 0.5 0 H 887.5 V 966 A 21.5 21.5 0 0 1 866 987.5 H 22 A 21.5 21.5 0 0 1 0.5 966 Z" /></clipPath><clipPath id="barClip"><rect x="24" y="68" width="384" height="14" rx="7" /></clipPath></defs>
   <style>
     text { text-rendering: geometricPrecision; }
@@ -72,21 +72,21 @@
     <line x1="304" y1="58" x2="304" y2="118" stroke="rgba(244, 234, 223, 0.08)" stroke-width="1" />
 
     <g transform="translate(328, 92)">
-      <text x="0" y="0" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="32" font-weight="500" fill="#7fc4b4">410</text>
+      <text x="0" y="0" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="32" font-weight="500" fill="#7fc4b4">417</text>
       <text x="0" y="22" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#a99fbb">12 MONTHS</text>
     </g>
 
     <text x="24" y="146" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" fill="#cdc2dc">current streak active</text></g>
         <g transform="translate(24, 252) scale(0.9459)"><rect x="0.5" y="0.5" width="887" height="703" rx="20" fill="#130920" stroke="rgba(244, 234, 223, 0.12)" stroke-width="1" />
     <text x="28" y="34" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.16em" fill="#ff7a45">CONTRIBUTION CITY</text>
-    <text x="860" y="34" text-anchor="end" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" fill="#cdc2dc">410 PUBLIC CONTRIBUTIONS · LAST 12 MONTHS</text>
+    <text x="860" y="34" text-anchor="end" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" fill="#cdc2dc">417 PUBLIC CONTRIBUTIONS · LAST 12 MONTHS</text>
     <g class="bar" data-tile="1" data-w="52" data-d="0" style="animation-delay:0.000s"><polygon points="738.2,121.0 750.0,127.8 750.0,163.8 738.2,157.0" fill="#7d3213" /><polygon points="750.0,127.8 761.8,121.0 761.8,157.0 750.0,163.8" fill="#57220c" /><polygon points="750.0,114.2 761.8,121.0 750.0,127.8 738.2,121.0" fill="#a6451a" /></g>
     <g class="bar" data-tile="1" data-w="52" data-d="1" style="animation-delay:0.000s"><polygon points="751.6,114.8 763.4,121.6 763.4,171.6 751.6,164.8" fill="#b34817" /><polygon points="763.4,121.6 775.3,114.8 775.3,164.8 763.4,171.6" fill="#82320e" /><polygon points="763.4,107.9 775.3,114.8 763.4,121.6 751.6,114.8" fill="#e06024" /></g>
     <g class="bar" data-tile="1" data-w="52" data-d="2" style="animation-delay:0.000s"><polygon points="765.1,124.5 776.9,131.3 776.9,179.3 765.1,172.5" fill="#b34817" /><polygon points="776.9,131.3 788.7,124.5 788.7,172.5 776.9,179.3" fill="#82320e" /><polygon points="776.9,117.7 788.7,124.5 776.9,131.3 765.1,124.5" fill="#e06024" /></g>
     <g class="bar" data-tile="1" data-w="52" data-d="3" style="animation-delay:0.000s"><polygon points="778.5,94.3 790.3,101.1 790.3,187.1 778.5,180.3" fill="#e06c33" /><polygon points="790.3,101.1 802.1,94.3 802.1,180.3 790.3,187.1" fill="#ad4d1f" /><polygon points="790.3,87.4 802.1,94.3 790.3,101.1 778.5,94.3" fill="#ff9a66" /></g>
     <g class="bar" data-tile="1" data-w="52" data-d="4" style="animation-delay:0.000s"><polygon points="791.9,156.0 803.7,162.8 803.7,194.8 791.9,188.0" fill="#7d3213" /><polygon points="803.7,162.8 815.5,156.0 815.5,188.0 803.7,194.8" fill="#57220c" /><polygon points="803.7,149.2 815.5,156.0 803.7,162.8 791.9,156.0" fill="#a6451a" /></g>
     <g class="bar" data-tile="1" data-w="52" data-d="5" style="animation-delay:0.000s"><polygon points="805.3,123.8 817.1,130.6 817.1,202.6 805.3,195.8" fill="#b34817" /><polygon points="817.1,130.6 828.9,123.8 828.9,195.8 817.1,202.6" fill="#82320e" /><polygon points="817.1,116.9 828.9,123.8 817.1,130.6 805.3,123.8" fill="#e06024" /></g>
-    <g class="bar" data-tile="1" data-w="52" data-d="6" style="animation-delay:0.000s"><polygon points="818.7,167.5 830.6,174.3 830.6,210.3 818.7,203.5" fill="#7d3213" /><polygon points="830.6,174.3 842.4,167.5 842.4,203.5 830.6,210.3" fill="#57220c" /><polygon points="830.6,160.7 842.4,167.5 830.6,174.3 818.7,167.5" fill="#a6451a" /></g>
+    <g class="bar" data-tile="1" data-w="52" data-d="6" style="animation-delay:0.000s"><polygon points="818.7,155.5 830.6,162.3 830.6,210.3 818.7,203.5" fill="#b34817" /><polygon points="830.6,162.3 842.4,155.5 842.4,203.5 830.6,210.3" fill="#82320e" /><polygon points="830.6,148.7 842.4,155.5 830.6,162.3 818.7,155.5" fill="#e06024" /></g>
     <polygon data-tile="1" data-w="51" data-d="0" points="736.6,157.9 748.4,164.8 736.6,171.6 724.8,164.8" fill="#221338" stroke="#070309" stroke-opacity="0.4" stroke-width="0.6" />
     <polygon data-tile="1" data-w="51" data-d="1" points="750.0,165.7 761.8,172.5 750.0,179.3 738.2,172.5" fill="#221338" stroke="#070309" stroke-opacity="0.4" stroke-width="0.6" />
     <polygon data-tile="1" data-w="51" data-d="2" points="763.4,173.4 775.3,180.3 763.4,187.1 751.6,180.3" fill="#221338" stroke="#070309" stroke-opacity="0.4" stroke-width="0.6" />
