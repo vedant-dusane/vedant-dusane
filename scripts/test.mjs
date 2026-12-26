@@ -10,68 +10,74 @@ import { selectProjects } from "../src/github-data.mjs";
 import { LIMITS } from "../src/tokens.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const ASSETS_DIR = path.join(ROOT, "assets");
+const POSTER_PATH = path.join(ROOT, "assets", "poster.svg");
+const MAX_POSTER_BYTES = 450 * 1024;
 
-function walkSvgs(dir) {
-  if (!fs.existsSync(dir)) return [];
-  const out = [];
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) out.push(...walkSvgs(full));
-    else if (entry.name.endsWith(".svg")) out.push(full);
-  }
-  return out;
-}
+test("assets/poster.svg is valid XML, self-contained, accessible, single-font-embed, and <= 450 KB", () => {
+  assert.ok(fs.existsSync(POSTER_PATH), "Missing assets/poster.svg");
+  const content = fs.readFileSync(POSTER_PATH, "utf8");
+  const bytes = Buffer.byteLength(content, "utf8");
 
-test("all generated SVGs are valid, self-contained, accessible, and within size limits", () => {
-  const svgs = walkSvgs(ASSETS_DIR);
-  assert.ok(svgs.length >= 9, `Expected >= 9 SVGs, found ${svgs.length}`);
-
-  let totalBytes = 0;
-  for (const file of svgs) {
-    const rel = path.relative(ROOT, file);
-    const content = fs.readFileSync(file, "utf8");
-    const bytes = Buffer.byteLength(content, "utf8");
-    totalBytes += bytes;
-
-    assert.equal(
-      XMLValidator.validate(content),
-      true,
-      `${rel} failed XML validation`,
-    );
-    assert.ok(content.includes('viewBox="'), `${rel} missing viewBox`);
-    assert.ok(content.includes('role="img"'), `${rel} missing role="img"`);
-    assert.ok(content.includes("<title"), `${rel} missing <title>`);
-    assert.ok(content.includes("<desc"), `${rel} missing <desc>`);
-    assert.ok(!/<script/i.test(content), `${rel} contains <script>`);
-    assert.ok(
-      !/<foreignObject/i.test(content),
-      `${rel} contains <foreignObject>`,
-    );
-    assert.ok(
-      !/href="http/i.test(content),
-      `${rel} contains external href="http`,
-    );
-    assert.ok(!/url\(http/i.test(content), `${rel} contains external url(http`);
-    assert.ok(!/@import/i.test(content), `${rel} contains @import`);
-    assert.ok(
-      !/rgba\(\s*0\s*,\s*0\s*,\s*0/i.test(content),
-      `${rel} contains raw black rgba`,
-    );
-    assert.ok(
-      bytes <= LIMITS.maxSvgBytes,
-      `${rel} exceeds 150 KB (${bytes} bytes)`,
-    );
-  }
-
+  assert.equal(
+    XMLValidator.validate(content),
+    true,
+    "poster.svg failed XML validation",
+  );
   assert.ok(
-    totalBytes <= LIMITS.maxTotalBytes,
-    `Total assets exceed 1 MB (${totalBytes} bytes)`,
+    content.includes('viewBox="0 0 888 '),
+    "poster.svg missing 888 viewBox",
+  );
+  assert.ok(content.includes('role="img"'), "poster.svg missing role=img");
+  assert.ok(content.includes("<title"), "poster.svg missing <title>");
+  assert.ok(content.includes("<desc"), "poster.svg missing <desc>");
+  assert.ok(!/<script/i.test(content), "poster.svg contains <script>");
+  assert.ok(
+    !/<foreignObject/i.test(content),
+    "poster.svg contains <foreignObject>",
+  );
+  assert.ok(
+    !/href="http/i.test(content),
+    "poster.svg contains external href=http",
+  );
+  assert.ok(
+    !/url\(http/i.test(content),
+    "poster.svg contains external url(http",
+  );
+  assert.ok(!/@import/i.test(content), "poster.svg contains @import");
+  assert.ok(
+    !/rgba\(\s*0\s*,\s*0\s*,\s*0/i.test(content),
+    "poster.svg contains raw black rgba",
+  );
+  assert.ok(
+    bytes <= MAX_POSTER_BYTES,
+    `poster.svg exceeds 450 KB (${bytes} bytes)`,
+  );
+
+  // Confirm fonts are embedded at most once per family
+  const fontFaceCount = (content.match(/@font-face/g) || []).length;
+  assert.ok(
+    fontFaceCount <= 3,
+    `Expected <= 3 @font-face rules (once per family), got ${fontFaceCount}`,
+  );
+});
+
+test("README.md uses a single non-linked <img> poster with meaningful alt text", () => {
+  const readme = fs.readFileSync(path.join(ROOT, "README.md"), "utf8");
+  assert.ok(
+    readme.includes('<img src="assets/poster.svg" width="100%" alt="'),
+    "Missing poster <img>",
+  );
+  assert.ok(
+    !readme.includes("!["),
+    "README must not use markdown ![]() images",
+  );
+  assert.ok(
+    !/<a[^>]*>\s*<img/i.test(readme),
+    "Poster image must not be wrapped in an <a> link",
   );
 });
 
 test("computeStreaks counts streak ending yesterday and respects Asia/Kolkata timezone edge", () => {
-  // 2026-12-25T19:00:00Z == 2026-12-26 00:30 IST
   const nowIstMidnight = new Date("2026-12-25T19:00:00Z");
   const days = [
     { date: "2026-12-23", contributionCount: 1 },
