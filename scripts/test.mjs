@@ -1,0 +1,163 @@
+import fs from "node:fs";
+import path from "node:path";
+import test from "node:test";
+import assert from "node:assert/strict";
+import { fileURLToPath } from "node:url";
+import { XMLValidator } from "fast-xml-parser";
+import { computeLanguageBreakdown, computeStreaks } from "../src/stats.mjs";
+import { selectProjects } from "../src/github-data.mjs";
+import { LIMITS } from "../src/tokens.mjs";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ASSETS_DIR = path.join(ROOT, "assets");
+
+function walkSvgs(dir) {
+  if (!fs.existsSync(dir)) return [];
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...walkSvgs(full));
+    else if (entry.name.endsWith(".svg")) out.push(full);
+  }
+  return out;
+}
+
+test("all generated SVGs are valid, self-contained, accessible, and within size limits", () => {
+  const svgs = walkSvgs(ASSETS_DIR);
+  assert.ok(svgs.length >= 9, `Expected >= 9 SVGs, found ${svgs.length}`);
+
+  let totalBytes = 0;
+  for (const file of svgs) {
+    const rel = path.relative(ROOT, file);
+    const content = fs.readFileSync(file, "utf8");
+    const bytes = Buffer.byteLength(content, "utf8");
+    totalBytes += bytes;
+
+    assert.equal(
+      XMLValidator.validate(content),
+      true,
+      `${rel} failed XML validation`,
+    );
+    assert.ok(content.includes('viewBox="'), `${rel} missing viewBox`);
+    assert.ok(content.includes('role="img"'), `${rel} missing role="img"`);
+    assert.ok(content.includes("<title"), `${rel} missing <title>`);
+    assert.ok(content.includes("<desc"), `${rel} missing <desc>`);
+    assert.ok(!/<script/i.test(content), `${rel} contains <script>`);
+    assert.ok(
+      !/<foreignObject/i.test(content),
+      `${rel} contains <foreignObject>`,
+    );
+    assert.ok(
+      !/href="http/i.test(content),
+      `${rel} contains external href="http`,
+    );
+    assert.ok(!/url\(http/i.test(content), `${rel} contains external url(http`);
+    assert.ok(!/@import/i.test(content), `${rel} contains @import`);
+    assert.ok(
+      !/rgba\(\s*0\s*,\s*0\s*,\s*0/i.test(content),
+      `${rel} contains raw black rgba`,
+    );
+    assert.ok(
+      bytes <= LIMITS.maxSvgBytes,
+      `${rel} exceeds 150 KB (${bytes} bytes)`,
+    );
+  }
+
+  assert.ok(
+    totalBytes <= LIMITS.maxTotalBytes,
+    `Total assets exceed 1 MB (${totalBytes} bytes)`,
+  );
+});
+
+test("computeStreaks counts streak ending yesterday and respects Asia/Kolkata timezone edge", () => {
+  // 2026-12-25T19:00:00Z == 2026-12-26 00:30 IST
+  const nowIstMidnight = new Date("2026-12-25T19:00:00Z");
+  const days = [
+    { date: "2026-12-23", contributionCount: 1 },
+    { date: "2026-12-24", contributionCount: 2 },
+    { date: "2026-12-25", contributionCount: 3 },
+    { date: "2026-12-26", contributionCount: 0 },
+  ];
+  const res = computeStreaks(days, "Asia/Kolkata", nowIstMidnight);
+  assert.equal(res.todayIso, "2026-12-26");
+  assert.equal(res.current, 3);
+  assert.equal(res.longest, 3);
+  assert.equal(res.total, 6);
+});
+
+test("selectProjects falls back from pins to recent public non-fork repos and excludes profile repo", () => {
+  const pinned = [
+    {
+      name: "Alpha",
+      description: "A",
+      url: "https://github.com/u/Alpha",
+      stargazerCount: 2,
+      primaryLanguage: { name: "TypeScript" },
+    },
+  ];
+  const recent = [
+    {
+      name: "vedant-dusane",
+      description: "profile",
+      url: "https://github.com/u/vedant-dusane",
+      isFork: false,
+    },
+    {
+      name: "ForkedRepo",
+      description: "fork",
+      url: "https://github.com/u/ForkedRepo",
+      isFork: true,
+    },
+    {
+      name: "Alpha",
+      description: "dup",
+      url: "https://github.com/u/Alpha",
+      isFork: false,
+    },
+    {
+      name: "Beta",
+      description: "B",
+      url: "https://github.com/u/Beta",
+      isFork: false,
+      primaryLanguage: { name: "Java" },
+    },
+  ];
+  const picked = selectProjects(pinned, recent, "vedant-dusane", 4);
+  assert.deepEqual(
+    picked.map((p) => p.name),
+    ["Alpha", "Beta"],
+  );
+});
+
+test("computeLanguageBreakdown weights by repo size and caps to 4", () => {
+  const repos = [
+    {
+      isFork: false,
+      isArchived: false,
+      diskUsage: 600,
+      primaryLanguage: { name: "TypeScript" },
+    },
+    {
+      isFork: false,
+      isArchived: false,
+      diskUsage: 300,
+      primaryLanguage: { name: "Java" },
+    },
+    {
+      isFork: false,
+      isArchived: false,
+      diskUsage: 100,
+      primaryLanguage: { name: "Python" },
+    },
+    {
+      isFork: true,
+      isArchived: false,
+      diskUsage: 9000,
+      primaryLanguage: { name: "C" },
+    },
+  ];
+  const out = computeLanguageBreakdown(repos, 4);
+  assert.equal(out[0].name, "TypeScript");
+  assert.equal(out[0].percent, 60);
+  assert.equal(out.length, 3);
+});

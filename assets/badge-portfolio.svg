@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio</title>
+  <desc id="desc">Open Portfolio</desc>
+  <defs></defs>
+  <style>
+    text { text-rendering: geometricPrecision; }
+    .mono { font-feature-settings: "zero" 1; font-variant-numeric: slashed-zero tabular-nums; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="0.5" y="0.5" width="179" height="39" rx="20" fill="#ff5a1f" stroke="#ff8a52" stroke-width="1" />
+    <text x="90" y="25" text-anchor="middle" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="500" letter-spacing="0.08em" fill="#1a0702">PORTFOLIO ↗</text>
+  
+</svg>

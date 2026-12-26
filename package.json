@@ -1,0 +1,26 @@
+{
+  "name": "vedant-dusane-profile-readme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/test.mjs",
+    "preview": "node scripts/preview.mjs",
+    "format": "prettier --write \"src/**/*.mjs\" \"scripts/**/*.mjs\" profile.config.json",
+    "format:check": "prettier --check \"src/**/*.mjs\" \"scripts/**/*.mjs\" profile.config.json",
+    "verify": "npm run format:check && npm run test"
+  },
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "^5.2.8",
+    "@fontsource/instrument-sans": "^5.2.8",
+    "@fontsource/jetbrains-mono": "^5.2.8"
+  },
+  "devDependencies": {
+    "fast-xml-parser": "^5.2.5",
+    "prettier": "^3.5.3"
+  }
+}
