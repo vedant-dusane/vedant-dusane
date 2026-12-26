@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="888" height="260" viewBox="0 0 888 260" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="360" viewBox="0 0 888 360" role="img" aria-labelledby="title desc">
   <title id="title">Contribution city</title>
-  <desc id="desc">129 public contributions over the last 52 weeks rendered in five flame-orange tones.</desc>
+  <desc id="desc">130 public contributions over the last 12 months rendered as a true isometric city in five flame-orange tones.</desc>
   <defs></defs>
   <style>
     text { text-rendering: geometricPrecision; }
     .mono { font-feature-settings: "zero" 1; font-variant-numeric: slashed-zero tabular-nums; }
     
     @keyframes riseIn {
-      from { opacity: 0; transform: translateY(8px); }
+      from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    .bar { animation: riseIn 0.8s ease-out both; }
+    .bar { animation: riseIn 0.75s ease-out both; }
   
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -20,1103 +20,395 @@
     }
   </style>
   
-    <rect x="0.5" y="0.5" width="887" height="259" rx="20" fill="#130920" stroke="rgba(244, 234, 223, 0.12)" stroke-width="1" />
+    <rect x="0.5" y="0.5" width="887" height="359" rx="20" fill="#130920" stroke="rgba(244, 234, 223, 0.12)" stroke-width="1" />
     <text x="28" y="34" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" letter-spacing="0.16em" fill="#ff7a45">CONTRIBUTION CITY</text>
-    <text x="860" y="34" text-anchor="end" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" fill="#cdc2dc">129 PUBLIC CONTRIBUTIONS · LAST 52 WEEKS</text>
-    <g class="bar" style="animation-delay:0.000s">
-          <rect x="41.8" y="96.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.000s">
-          <rect x="52.8" y="111.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.000s">
-          <rect x="63.8" y="125.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.000s">
-          <rect x="74.8" y="140.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.000s">
-          <rect x="85.8" y="154.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.000s">
-          <rect x="96.8" y="169.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.000s">
-          <rect x="107.8" y="183.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.015s">
-          <rect x="56.0" y="97.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.015s">
-          <rect x="67.0" y="111.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.015s">
-          <rect x="78.0" y="126.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.015s">
-          <rect x="89.0" y="140.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.015s">
-          <rect x="100.0" y="155.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.015s">
-          <rect x="111.0" y="169.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.015s">
-          <rect x="122.0" y="184.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.030s">
-          <rect x="70.2" y="97.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.030s">
-          <rect x="81.2" y="111.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.030s">
-          <rect x="92.2" y="126.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.030s">
-          <rect x="103.2" y="140.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.030s">
-          <rect x="114.2" y="155.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.030s">
-          <rect x="125.2" y="169.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.030s">
-          <rect x="136.2" y="184.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.045s">
-          <rect x="84.4" y="97.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.045s">
-          <rect x="95.4" y="111.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.045s">
-          <rect x="106.4" y="126.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.045s">
-          <rect x="117.4" y="140.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.045s">
-          <rect x="128.4" y="155.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.045s">
-          <rect x="139.4" y="169.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.045s">
-          <rect x="150.4" y="184.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.060s">
-          <rect x="98.6" y="97.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.060s">
-          <rect x="109.6" y="111.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.060s">
-          <rect x="120.6" y="126.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.060s">
-          <rect x="131.6" y="140.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.060s">
-          <rect x="142.6" y="155.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.060s">
-          <rect x="153.6" y="169.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.060s">
-          <rect x="164.6" y="184.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.075s">
-          <rect x="112.8" y="97.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.075s">
-          <rect x="123.8" y="111.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.075s">
-          <rect x="134.8" y="126.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.075s">
-          <rect x="145.8" y="140.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.075s">
-          <rect x="156.8" y="155.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.075s">
-          <rect x="167.8" y="169.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.075s">
-          <rect x="178.8" y="184.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.090s">
-          <rect x="127.0" y="97.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.090s">
-          <rect x="138.0" y="112.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.090s">
-          <rect x="149.0" y="126.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.090s">
-          <rect x="160.0" y="141.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.090s">
-          <rect x="171.0" y="155.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.090s">
-          <rect x="182.0" y="170.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.090s">
-          <rect x="193.0" y="184.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.105s">
-          <rect x="141.2" y="97.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.105s">
-          <rect x="152.2" y="112.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.105s">
-          <rect x="163.2" y="126.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.105s">
-          <rect x="174.2" y="141.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.105s">
-          <rect x="185.2" y="155.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.105s">
-          <rect x="196.2" y="170.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.105s">
-          <rect x="207.2" y="184.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.120s">
-          <rect x="155.4" y="97.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.120s">
-          <rect x="166.4" y="112.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.120s">
-          <rect x="177.4" y="126.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.120s">
-          <rect x="188.4" y="141.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.120s">
-          <rect x="199.4" y="155.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.120s">
-          <rect x="210.4" y="170.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.120s">
-          <rect x="221.4" y="184.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.135s">
-          <rect x="169.6" y="97.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.135s">
-          <rect x="180.6" y="112.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.135s">
-          <rect x="191.6" y="126.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.135s">
-          <rect x="202.6" y="141.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.135s">
-          <rect x="213.6" y="155.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.135s">
-          <rect x="224.6" y="170.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.135s">
-          <rect x="235.6" y="184.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.150s">
-          <rect x="183.8" y="97.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.150s">
-          <rect x="194.8" y="112.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.150s">
-          <rect x="205.8" y="126.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.150s">
-          <rect x="216.8" y="141.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.150s">
-          <rect x="227.8" y="155.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.150s">
-          <rect x="238.8" y="170.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.150s">
-          <rect x="249.8" y="184.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.165s">
-          <rect x="198.0" y="98.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.165s">
-          <rect x="209.0" y="112.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.165s">
-          <rect x="220.0" y="127.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.165s">
-          <rect x="231.0" y="141.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.165s">
-          <rect x="242.0" y="156.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.165s">
-          <rect x="253.0" y="170.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.165s">
-          <rect x="264.0" y="185.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.180s">
-          <rect x="212.2" y="98.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.180s">
-          <rect x="223.2" y="112.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.180s">
-          <rect x="234.2" y="127.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.180s">
-          <rect x="245.2" y="141.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.180s">
-          <rect x="256.2" y="156.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.180s">
-          <rect x="267.2" y="170.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.180s">
-          <rect x="278.2" y="185.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.195s">
-          <rect x="226.4" y="98.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.195s">
-          <rect x="237.4" y="112.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.195s">
-          <rect x="248.4" y="127.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.195s">
-          <rect x="259.4" y="141.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.195s">
-          <rect x="270.4" y="156.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.195s">
-          <rect x="281.4" y="170.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.195s">
-          <rect x="292.4" y="185.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.210s">
-          <rect x="240.6" y="98.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.210s">
-          <rect x="251.6" y="112.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.210s">
-          <rect x="262.6" y="127.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.210s">
-          <rect x="273.6" y="141.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.210s">
-          <rect x="284.6" y="156.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.210s">
-          <rect x="295.6" y="154.3" width="10" height="21.5" rx="2" fill="#8a3614" />
-        </g>
-    <g class="bar" style="animation-delay:0.210s">
-          <rect x="306.6" y="142.3" width="10" height="48.0" rx="2" fill="#ff8a52" />
-        </g>
-    <g class="bar" style="animation-delay:0.225s">
-          <rect x="254.8" y="72.9" width="10" height="30.5" rx="2" fill="#8a3614" />
-        </g>
-    <g class="bar" style="animation-delay:0.225s">
-          <rect x="265.8" y="112.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.225s">
-          <rect x="276.8" y="127.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.225s">
-          <rect x="287.8" y="141.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.225s">
-          <rect x="298.8" y="156.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.225s">
-          <rect x="309.8" y="170.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.225s">
-          <rect x="320.8" y="185.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.240s">
-          <rect x="269.0" y="98.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.240s">
-          <rect x="280.0" y="113.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.240s">
-          <rect x="291.0" y="127.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.240s">
-          <rect x="302.0" y="142.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.240s">
-          <rect x="313.0" y="156.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.240s">
-          <rect x="324.0" y="171.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.240s">
-          <rect x="335.0" y="185.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.255s">
-          <rect x="283.2" y="98.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.255s">
-          <rect x="294.2" y="113.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.255s">
-          <rect x="305.2" y="127.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.255s">
-          <rect x="316.2" y="142.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.255s">
-          <rect x="327.2" y="156.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.255s">
-          <rect x="338.2" y="171.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.255s">
-          <rect x="349.2" y="185.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.270s">
-          <rect x="297.4" y="98.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.270s">
-          <rect x="308.4" y="113.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.270s">
-          <rect x="319.4" y="127.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.270s">
-          <rect x="330.4" y="142.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.270s">
-          <rect x="341.4" y="156.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.270s">
-          <rect x="352.4" y="171.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.270s">
-          <rect x="363.4" y="185.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.285s">
-          <rect x="311.6" y="98.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.285s">
-          <rect x="322.6" y="113.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.285s">
-          <rect x="333.6" y="127.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.285s">
-          <rect x="344.6" y="142.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.285s">
-          <rect x="355.6" y="156.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.285s">
-          <rect x="366.6" y="171.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.285s">
-          <rect x="377.6" y="185.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.300s">
-          <rect x="325.8" y="98.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.300s">
-          <rect x="336.8" y="113.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.300s">
-          <rect x="347.8" y="127.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.300s">
-          <rect x="358.8" y="142.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.300s">
-          <rect x="369.8" y="156.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.300s">
-          <rect x="380.8" y="171.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.300s">
-          <rect x="391.8" y="185.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.315s">
-          <rect x="340.0" y="99.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.315s">
-          <rect x="351.0" y="113.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.315s">
-          <rect x="362.0" y="128.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.315s">
-          <rect x="373.0" y="142.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.315s">
-          <rect x="384.0" y="157.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.315s">
-          <rect x="395.0" y="171.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.315s">
-          <rect x="406.0" y="186.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.330s">
-          <rect x="354.2" y="99.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.330s">
-          <rect x="365.2" y="113.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.330s">
-          <rect x="376.2" y="128.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.330s">
-          <rect x="387.2" y="142.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.330s">
-          <rect x="398.2" y="157.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.330s">
-          <rect x="409.2" y="171.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.330s">
-          <rect x="420.2" y="151.6" width="10" height="39.5" rx="2" fill="#cc4e1b" />
-        </g>
-    <g class="bar" style="animation-delay:0.345s">
-          <rect x="368.4" y="99.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.345s">
-          <rect x="379.4" y="113.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.345s">
-          <rect x="390.4" y="107.2" width="10" height="26.0" rx="2" fill="#8a3614" />
-        </g>
-    <g class="bar" style="animation-delay:0.345s">
-          <rect x="401.4" y="142.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.345s">
-          <rect x="412.4" y="157.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.345s">
-          <rect x="423.4" y="171.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.345s">
-          <rect x="434.4" y="186.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.360s">
-          <rect x="382.6" y="99.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.360s">
-          <rect x="393.6" y="101.8" width="10" height="17.0" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.360s">
-          <rect x="404.6" y="107.3" width="10" height="26.0" rx="2" fill="#8a3614" />
-        </g>
-    <g class="bar" style="animation-delay:0.360s">
-          <rect x="415.6" y="135.3" width="10" height="12.5" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.360s">
-          <rect x="426.6" y="157.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.360s">
-          <rect x="437.6" y="155.3" width="10" height="21.5" rx="2" fill="#8a3614" />
-        </g>
-    <g class="bar" style="animation-delay:0.360s">
-          <rect x="448.6" y="186.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.375s">
-          <rect x="396.8" y="99.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.375s">
-          <rect x="407.8" y="101.9" width="10" height="17.0" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.375s">
-          <rect x="418.8" y="128.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.375s">
-          <rect x="429.8" y="142.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.375s">
-          <rect x="440.8" y="157.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.375s">
-          <rect x="451.8" y="171.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.375s">
-          <rect x="462.8" y="160.9" width="10" height="30.5" rx="2" fill="#8a3614" />
-        </g>
-    <g class="bar" style="animation-delay:0.390s">
-          <rect x="411.0" y="99.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.390s">
-          <rect x="422.0" y="114.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.390s">
-          <rect x="433.0" y="128.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.390s">
-          <rect x="444.0" y="135.5" width="10" height="12.5" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.390s">
-          <rect x="455.0" y="157.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.390s">
-          <rect x="466.0" y="160.0" width="10" height="17.0" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.390s">
-          <rect x="477.0" y="186.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.405s">
-          <rect x="425.2" y="99.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.405s">
-          <rect x="436.2" y="114.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.405s">
-          <rect x="447.2" y="128.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.405s">
-          <rect x="458.2" y="143.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.405s">
-          <rect x="469.2" y="157.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.405s">
-          <rect x="480.2" y="172.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.405s">
-          <rect x="491.2" y="143.6" width="10" height="48.0" rx="2" fill="#cc4e1b" />
-        </g>
-    <g class="bar" style="animation-delay:0.420s">
-          <rect x="439.4" y="56.7" width="10" height="48.0" rx="2" fill="#ff8a52" />
-        </g>
-    <g class="bar" style="animation-delay:0.420s">
-          <rect x="450.4" y="114.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.420s">
-          <rect x="461.4" y="128.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.420s">
-          <rect x="472.4" y="143.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.420s">
-          <rect x="483.4" y="157.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.420s">
-          <rect x="494.4" y="172.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.420s">
-          <rect x="505.4" y="186.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.435s">
-          <rect x="453.6" y="99.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.435s">
-          <rect x="464.6" y="114.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.435s">
-          <rect x="475.6" y="128.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.435s">
-          <rect x="486.6" y="108.8" width="10" height="39.5" rx="2" fill="#cc4e1b" />
-        </g>
-    <g class="bar" style="animation-delay:0.435s">
-          <rect x="497.6" y="157.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.435s">
-          <rect x="508.6" y="172.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.435s">
-          <rect x="519.6" y="186.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.450s">
-          <rect x="467.8" y="99.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.450s">
-          <rect x="478.8" y="114.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.450s">
-          <rect x="489.8" y="128.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.450s">
-          <rect x="500.8" y="143.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.450s">
-          <rect x="511.8" y="157.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.450s">
-          <rect x="522.8" y="172.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.450s">
-          <rect x="533.8" y="186.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.465s">
-          <rect x="482.0" y="100.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.465s">
-          <rect x="493.0" y="114.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.465s">
-          <rect x="504.0" y="129.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.465s">
-          <rect x="515.0" y="143.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.465s">
-          <rect x="526.0" y="158.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.465s">
-          <rect x="537.0" y="172.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.465s">
-          <rect x="548.0" y="187.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.480s">
-          <rect x="496.2" y="100.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.480s">
-          <rect x="507.2" y="114.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.480s">
-          <rect x="518.2" y="129.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.480s">
-          <rect x="529.2" y="143.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.480s">
-          <rect x="540.2" y="158.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.480s">
-          <rect x="551.2" y="172.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.480s">
-          <rect x="562.2" y="187.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.495s">
-          <rect x="510.4" y="100.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.495s">
-          <rect x="521.4" y="114.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.495s">
-          <rect x="532.4" y="129.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.495s">
-          <rect x="543.4" y="143.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.495s">
-          <rect x="554.4" y="158.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.495s">
-          <rect x="565.4" y="172.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.495s">
-          <rect x="576.4" y="187.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.510s">
-          <rect x="524.6" y="100.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.510s">
-          <rect x="535.6" y="114.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.510s">
-          <rect x="546.6" y="129.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.510s">
-          <rect x="557.6" y="143.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.510s">
-          <rect x="568.6" y="158.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.510s">
-          <rect x="579.6" y="172.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.510s">
-          <rect x="590.6" y="187.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.525s">
-          <rect x="538.8" y="100.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.525s">
-          <rect x="549.8" y="114.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.525s">
-          <rect x="560.8" y="129.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.525s">
-          <rect x="571.8" y="143.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.525s">
-          <rect x="582.8" y="158.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.525s">
-          <rect x="593.8" y="172.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.525s">
-          <rect x="604.8" y="187.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.540s">
-          <rect x="553.0" y="100.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.540s">
-          <rect x="564.0" y="115.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.540s">
-          <rect x="575.0" y="129.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.540s">
-          <rect x="586.0" y="144.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.540s">
-          <rect x="597.0" y="158.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.540s">
-          <rect x="608.0" y="173.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.540s">
-          <rect x="619.0" y="187.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.555s">
-          <rect x="567.2" y="100.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.555s">
-          <rect x="578.2" y="115.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.555s">
-          <rect x="589.2" y="122.1" width="10" height="12.5" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.555s">
-          <rect x="600.2" y="144.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.555s">
-          <rect x="611.2" y="124.1" width="10" height="39.5" rx="2" fill="#cc4e1b" />
-        </g>
-    <g class="bar" style="animation-delay:0.555s">
-          <rect x="622.2" y="173.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.555s">
-          <rect x="633.2" y="144.6" width="10" height="48.0" rx="2" fill="#ff8a52" />
-        </g>
-    <g class="bar" style="animation-delay:0.570s">
-          <rect x="581.4" y="100.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.570s">
-          <rect x="592.4" y="103.2" width="10" height="17.0" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.570s">
-          <rect x="603.4" y="129.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.570s">
-          <rect x="614.4" y="144.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.570s">
-          <rect x="625.4" y="158.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.570s">
-          <rect x="636.4" y="173.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.570s">
-          <rect x="647.4" y="187.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.585s">
-          <rect x="595.6" y="100.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.585s">
-          <rect x="606.6" y="115.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.585s">
-          <rect x="617.6" y="129.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.585s">
-          <rect x="628.6" y="144.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.585s">
-          <rect x="639.6" y="158.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.585s">
-          <rect x="650.6" y="173.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.585s">
-          <rect x="661.6" y="187.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.600s">
-          <rect x="609.8" y="100.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.600s">
-          <rect x="620.8" y="115.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.600s">
-          <rect x="631.8" y="129.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.600s">
-          <rect x="642.8" y="144.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.600s">
-          <rect x="653.8" y="158.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.600s">
-          <rect x="664.8" y="173.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.600s">
-          <rect x="675.8" y="187.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.615s">
-          <rect x="624.0" y="101.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.615s">
-          <rect x="635.0" y="115.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.615s">
-          <rect x="646.0" y="130.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.615s">
-          <rect x="657.0" y="144.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.615s">
-          <rect x="668.0" y="159.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.615s">
-          <rect x="679.0" y="173.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.615s">
-          <rect x="690.0" y="188.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.630s">
-          <rect x="638.2" y="101.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.630s">
-          <rect x="649.2" y="115.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.630s">
-          <rect x="660.2" y="130.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.630s">
-          <rect x="671.2" y="144.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.630s">
-          <rect x="682.2" y="159.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.630s">
-          <rect x="693.2" y="173.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.630s">
-          <rect x="704.2" y="188.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.645s">
-          <rect x="652.4" y="101.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.645s">
-          <rect x="663.4" y="115.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.645s">
-          <rect x="674.4" y="130.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.645s">
-          <rect x="685.4" y="144.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.645s">
-          <rect x="696.4" y="159.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.645s">
-          <rect x="707.4" y="173.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.645s">
-          <rect x="718.4" y="188.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.660s">
-          <rect x="666.6" y="101.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.660s">
-          <rect x="677.6" y="115.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.660s">
-          <rect x="688.6" y="130.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.660s">
-          <rect x="699.6" y="144.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.660s">
-          <rect x="710.6" y="159.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.660s">
-          <rect x="721.6" y="173.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.660s">
-          <rect x="732.6" y="188.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.675s">
-          <rect x="680.8" y="101.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.675s">
-          <rect x="691.8" y="115.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.675s">
-          <rect x="702.8" y="130.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.675s">
-          <rect x="713.8" y="144.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.675s">
-          <rect x="724.8" y="159.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.675s">
-          <rect x="735.8" y="173.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.675s">
-          <rect x="746.8" y="188.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.690s">
-          <rect x="695.0" y="101.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.690s">
-          <rect x="706.0" y="116.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.690s">
-          <rect x="717.0" y="130.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.690s">
-          <rect x="728.0" y="145.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.690s">
-          <rect x="739.0" y="159.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.690s">
-          <rect x="750.0" y="174.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.690s">
-          <rect x="761.0" y="188.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.705s">
-          <rect x="709.2" y="101.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.705s">
-          <rect x="720.2" y="116.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.705s">
-          <rect x="731.2" y="130.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.705s">
-          <rect x="742.2" y="145.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.705s">
-          <rect x="753.2" y="159.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.705s">
-          <rect x="764.2" y="174.1" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.705s">
-          <rect x="775.2" y="188.6" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.720s">
-          <rect x="723.4" y="101.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.720s">
-          <rect x="734.4" y="116.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.720s">
-          <rect x="745.4" y="130.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.720s">
-          <rect x="756.4" y="145.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.720s">
-          <rect x="767.4" y="159.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.720s">
-          <rect x="778.4" y="174.2" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.720s">
-          <rect x="789.4" y="188.7" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.735s">
-          <rect x="737.6" y="101.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.735s">
-          <rect x="748.6" y="116.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.735s">
-          <rect x="759.6" y="130.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.735s">
-          <rect x="770.6" y="145.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.735s">
-          <rect x="781.6" y="159.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.735s">
-          <rect x="792.6" y="174.3" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.735s">
-          <rect x="803.6" y="188.8" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.750s">
-          <rect x="751.8" y="101.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.750s">
-          <rect x="762.8" y="116.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.750s">
-          <rect x="773.8" y="130.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.750s">
-          <rect x="784.8" y="145.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.750s">
-          <rect x="795.8" y="159.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.750s">
-          <rect x="806.8" y="174.4" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.750s">
-          <rect x="817.8" y="188.9" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.765s">
-          <rect x="766.0" y="102.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.765s">
-          <rect x="777.0" y="116.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.765s">
-          <rect x="788.0" y="131.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.765s">
-          <rect x="799.0" y="145.5" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.765s">
-          <rect x="810.0" y="160.0" width="10" height="5.0" rx="2" fill="#1b0f2e" />
-        </g>
-    <g class="bar" style="animation-delay:0.765s">
-          <rect x="821.0" y="162.5" width="10" height="17.0" rx="2" fill="#4a2315" />
-        </g>
-    <g class="bar" style="animation-delay:0.765s">
-          <rect x="832.0" y="181.5" width="10" height="12.5" rx="2" fill="#4a2315" />
-        </g>
-    <text x="28" y="242" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#a99fbb">LESS</text>
-    <rect x="66" y="232" width="11" height="11" rx="3" fill="#1b0f2e" /><rect x="82" y="232" width="11" height="11" rx="3" fill="#4a2315" /><rect x="98" y="232" width="11" height="11" rx="3" fill="#8a3614" /><rect x="114" y="232" width="11" height="11" rx="3" fill="#cc4e1b" /><rect x="130" y="232" width="11" height="11" rx="3" fill="#ff8a52" />
-    <text x="152" y="242" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#a99fbb">MORE</text>
+    <text x="860" y="34" text-anchor="end" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" fill="#cdc2dc">130 PUBLIC CONTRIBUTIONS · LAST 12 MONTHS</text>
+    <polygon data-tile="1" points="48.0,227.8 55.2,232.0 48.0,236.2 40.8,232.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="58.7,236.8 65.9,240.9 58.7,245.1 51.5,240.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="69.3,245.7 76.5,249.8 69.3,254.0 62.1,249.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="80.0,254.6 87.2,258.8 80.0,262.9 72.8,258.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="90.6,263.5 97.8,267.7 90.6,271.8 83.4,267.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="101.3,272.5 108.5,276.6 101.3,280.8 94.1,276.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="111.9,281.4 119.1,285.5 111.9,289.7 104.7,285.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="61.8,225.5 69.0,229.7 61.8,233.8 54.6,229.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="72.5,234.4 79.7,238.6 72.5,242.7 65.3,238.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="83.1,243.4 90.3,247.5 83.1,251.7 75.9,247.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="93.8,252.3 101.0,256.4 93.8,260.6 86.6,256.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="104.4,261.2 111.6,265.4 104.4,269.5 97.2,265.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="115.1,270.1 122.3,274.3 115.1,278.4 107.9,274.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="125.8,279.1 133.0,283.2 125.8,287.4 118.6,283.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="75.6,223.2 82.8,227.4 75.6,231.5 68.4,227.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="86.3,232.1 93.5,236.3 86.3,240.4 79.1,236.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="97.0,241.0 104.2,245.2 97.0,249.3 89.8,245.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="107.6,250.0 114.8,254.1 107.6,258.3 100.4,254.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="118.3,258.9 125.5,263.0 118.3,267.2 111.1,263.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="128.9,267.8 136.1,272.0 128.9,276.1 121.7,272.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="139.6,276.7 146.8,280.9 139.6,285.0 132.4,280.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="89.5,220.9 96.7,225.0 89.5,229.2 82.3,225.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="100.1,229.8 107.3,234.0 100.1,238.1 92.9,234.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="110.8,238.7 118.0,242.9 110.8,247.0 103.6,242.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="121.4,247.6 128.6,251.8 121.4,255.9 114.2,251.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="132.1,256.6 139.3,260.7 132.1,264.9 124.9,260.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="142.8,265.5 150.0,269.6 142.8,273.8 135.6,269.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="153.4,274.4 160.6,278.6 153.4,282.7 146.2,278.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="103.3,218.6 110.5,222.7 103.3,226.9 96.1,222.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="114.0,227.5 121.2,231.6 114.0,235.8 106.8,231.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="124.6,236.4 131.8,240.5 124.6,244.7 117.4,240.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="135.3,245.3 142.5,249.5 135.3,253.6 128.1,249.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="145.9,254.2 153.1,258.4 145.9,262.5 138.7,258.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="156.6,263.2 163.8,267.3 156.6,271.5 149.4,267.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="167.2,272.1 174.4,276.2 167.2,280.4 160.0,276.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="117.1,216.2 124.3,220.4 117.1,224.5 109.9,220.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="127.8,225.2 135.0,229.3 127.8,233.5 120.6,229.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="138.4,234.1 145.6,238.2 138.4,242.4 131.2,238.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="149.1,243.0 156.3,247.1 149.1,251.3 141.9,247.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="159.7,251.9 166.9,256.1 159.7,260.2 152.5,256.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="170.4,260.8 177.6,265.0 170.4,269.1 163.2,265.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="181.1,269.8 188.3,273.9 181.1,278.1 173.9,273.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="130.9,213.9 138.1,218.1 130.9,222.2 123.7,218.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="141.6,222.8 148.8,227.0 141.6,231.1 134.4,227.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="152.3,231.8 159.5,235.9 152.3,240.1 145.1,235.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="162.9,240.7 170.1,244.8 162.9,249.0 155.7,244.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="173.6,249.6 180.8,253.7 173.6,257.9 166.4,253.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="184.2,258.5 191.4,262.7 184.2,266.8 177.0,262.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="194.9,267.4 202.1,271.6 194.9,275.7 187.7,271.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="144.8,211.6 152.0,215.7 144.8,219.9 137.6,215.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="155.4,220.5 162.6,224.7 155.4,228.8 148.2,224.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="166.1,229.4 173.3,233.6 166.1,237.7 158.9,233.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="176.7,238.3 183.9,242.5 176.7,246.6 169.5,242.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="187.4,247.3 194.6,251.4 187.4,255.6 180.2,251.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="198.0,256.2 205.2,260.3 198.0,264.5 190.8,260.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="208.7,265.1 215.9,269.3 208.7,273.4 201.5,269.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="158.6,209.3 165.8,213.4 158.6,217.6 151.4,213.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="169.2,218.2 176.4,222.3 169.2,226.5 162.0,222.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="179.9,227.1 187.1,231.3 179.9,235.4 172.7,231.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="190.6,236.0 197.8,240.2 190.6,244.3 183.4,240.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="201.2,244.9 208.4,249.1 201.2,253.2 194.0,249.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="211.9,253.9 219.1,258.0 211.9,262.2 204.7,258.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="222.5,262.8 229.7,266.9 222.5,271.1 215.3,266.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="172.4,206.9 179.6,211.1 172.4,215.2 165.2,211.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="183.1,215.9 190.3,220.0 183.1,224.2 175.9,220.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="193.7,224.8 200.9,228.9 193.7,233.1 186.5,228.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="204.4,233.7 211.6,237.9 204.4,242.0 197.2,237.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="215.0,242.6 222.2,246.8 215.0,250.9 207.8,246.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="225.7,251.5 232.9,255.7 225.7,259.8 218.5,255.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="236.4,260.5 243.6,264.6 236.4,268.8 229.2,264.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="186.2,204.6 193.4,208.8 186.2,212.9 179.0,208.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="196.9,213.5 204.1,217.7 196.9,221.8 189.7,217.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="207.6,222.5 214.8,226.6 207.6,230.8 200.4,226.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="218.2,231.4 225.4,235.5 218.2,239.7 211.0,235.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="228.9,240.3 236.1,244.4 228.9,248.6 221.7,244.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="239.5,249.2 246.7,253.4 239.5,257.5 232.3,253.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="250.2,258.1 257.4,262.3 250.2,266.4 243.0,262.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="200.1,202.3 207.3,206.4 200.1,210.6 192.9,206.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="210.7,211.2 217.9,215.4 210.7,219.5 203.5,215.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="221.4,220.1 228.6,224.3 221.4,228.4 214.2,224.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="232.0,229.1 239.2,233.2 232.0,237.4 224.8,233.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="242.7,238.0 249.9,242.1 242.7,246.3 235.5,242.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="253.3,246.9 260.5,251.0 253.3,255.2 246.1,251.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="264.0,255.8 271.2,260.0 264.0,264.1 256.8,260.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="213.9,200.0 221.1,204.1 213.9,208.3 206.7,204.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="224.5,208.9 231.7,213.0 224.5,217.2 217.3,213.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="235.2,217.8 242.4,222.0 235.2,226.1 228.0,222.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="245.9,226.7 253.1,230.9 245.9,235.0 238.7,230.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="256.5,235.7 263.7,239.8 256.5,244.0 249.3,239.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="267.2,244.6 274.4,248.7 267.2,252.9 260.0,248.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="277.8,253.5 285.0,257.6 277.8,261.8 270.6,257.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="227.7,197.6 234.9,201.8 227.7,205.9 220.5,201.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="238.4,206.6 245.6,210.7 238.4,214.9 231.2,210.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="249.0,215.5 256.2,219.6 249.0,223.8 241.8,219.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="259.7,224.4 266.9,228.6 259.7,232.7 252.5,228.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="270.3,233.3 277.5,237.5 270.3,241.6 263.1,237.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="281.0,242.3 288.2,246.4 281.0,250.6 273.8,246.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="291.6,251.2 298.8,255.3 291.6,259.5 284.4,255.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="241.5,195.3 248.7,199.5 241.5,203.6 234.3,199.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="252.2,204.2 259.4,208.4 252.2,212.5 245.0,208.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="262.8,213.2 270.0,217.3 262.8,221.5 255.6,217.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="273.5,222.1 280.7,226.2 273.5,230.4 266.3,226.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="284.2,231.0 291.4,235.2 284.2,239.3 277.0,235.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="294.8,239.9 302.0,244.1 294.8,248.2 287.6,244.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="305.5,248.8 312.7,253.0 305.5,257.1 298.3,253.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="255.4,193.0 262.6,197.1 255.4,201.3 248.2,197.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="266.0,201.9 273.2,206.1 266.0,210.2 258.8,206.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="276.7,210.8 283.9,215.0 276.7,219.1 269.5,215.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="287.3,219.8 294.5,223.9 287.3,228.1 280.1,223.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="298.0,228.7 305.2,232.8 298.0,237.0 290.8,232.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.210s"><polygon points="301.4,231.8 308.6,235.9 308.6,245.9 301.4,241.8" fill="#4d2211" /><polygon points="308.6,235.9 315.8,231.8 315.8,241.8 308.6,245.9" fill="#33160b" /><polygon points="308.6,227.6 315.8,231.8 308.6,235.9 301.4,231.8" fill="#6e3118" /></g>
+    <g class="bar" data-tile="1" style="animation-delay:0.210s"><polygon points="312.1,196.7 319.3,200.8 319.3,254.8 312.1,250.7" fill="#e06c33" /><polygon points="319.3,200.8 326.5,196.7 326.5,250.7 319.3,254.8" fill="#ad4d1f" /><polygon points="319.3,192.5 326.5,196.7 319.3,200.8 312.1,196.7" fill="#ff9a66" /></g>
+    <g class="bar" data-tile="1" style="animation-delay:0.224s"><polygon points="262.0,178.8 269.2,183.0 269.2,199.0 262.0,194.8" fill="#7d3213" /><polygon points="269.2,183.0 276.4,178.8 276.4,194.8 269.2,199.0" fill="#57220c" /><polygon points="269.2,174.7 276.4,178.8 269.2,183.0 262.0,178.8" fill="#a6451a" /></g>
+    <polygon data-tile="1" points="279.8,199.6 287.0,203.7 279.8,207.9 272.6,203.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="290.5,208.5 297.7,212.7 290.5,216.8 283.3,212.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="301.2,217.4 308.4,221.6 301.2,225.7 294.0,221.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="311.8,226.4 319.0,230.5 311.8,234.7 304.6,230.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="322.5,235.3 329.7,239.4 322.5,243.6 315.3,239.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="333.1,244.2 340.3,248.4 333.1,252.5 325.9,248.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="283.0,188.3 290.2,192.5 283.0,196.6 275.8,192.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="293.7,197.3 300.9,201.4 293.7,205.6 286.5,201.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="304.3,206.2 311.5,210.3 304.3,214.5 297.1,210.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="315.0,215.1 322.2,219.3 315.0,223.4 307.8,219.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="325.6,224.0 332.8,228.2 325.6,232.3 318.4,228.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="336.3,233.0 343.5,237.1 336.3,241.3 329.1,237.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="346.9,241.9 354.1,246.0 346.9,250.2 339.7,246.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="296.8,186.0 304.0,190.2 296.8,194.3 289.6,190.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="307.5,194.9 314.7,199.1 307.5,203.2 300.3,199.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="318.1,203.9 325.3,208.0 318.1,212.2 310.9,208.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="328.8,212.8 336.0,216.9 328.8,221.1 321.6,216.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="339.5,221.7 346.7,225.9 339.5,230.0 332.3,225.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="350.1,230.6 357.3,234.8 350.1,238.9 342.9,234.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="360.8,239.6 368.0,243.7 360.8,247.9 353.6,243.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="310.7,183.7 317.9,187.8 310.7,192.0 303.5,187.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="321.3,192.6 328.5,196.8 321.3,200.9 314.1,196.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="332.0,201.5 339.2,205.7 332.0,209.8 324.8,205.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="342.6,210.5 349.8,214.6 342.6,218.8 335.4,214.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="353.3,219.4 360.5,223.5 353.3,227.7 346.1,223.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="363.9,228.3 371.1,232.5 363.9,236.6 356.7,232.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="374.6,237.2 381.8,241.4 374.6,245.5 367.4,241.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="324.5,181.4 331.7,185.5 324.5,189.7 317.3,185.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="335.1,190.3 342.3,194.4 335.1,198.6 327.9,194.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="345.8,199.2 353.0,203.4 345.8,207.5 338.6,203.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="356.4,208.1 363.6,212.3 356.4,216.4 349.2,212.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="367.1,217.1 374.3,221.2 367.1,225.4 359.9,221.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="377.8,226.0 385.0,230.1 377.8,234.3 370.6,230.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="388.4,234.9 395.6,239.1 388.4,243.2 381.2,239.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="338.3,179.0 345.5,183.2 338.3,187.3 331.1,183.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="349.0,188.0 356.2,192.1 349.0,196.3 341.8,192.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="359.6,196.9 366.8,201.0 359.6,205.2 352.4,201.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="370.3,205.8 377.5,210.0 370.3,214.1 363.1,210.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="380.9,214.7 388.1,218.9 380.9,223.0 373.7,218.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="391.6,223.7 398.8,227.8 391.6,232.0 384.4,227.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="402.2,232.6 409.4,236.7 402.2,240.9 395.0,236.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="352.1,176.7 359.3,180.9 352.1,185.0 344.9,180.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="362.8,185.6 370.0,189.8 362.8,193.9 355.6,189.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="373.4,194.6 380.6,198.7 373.4,202.9 366.2,198.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="384.1,203.5 391.3,207.6 384.1,211.8 376.9,207.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="394.8,212.4 402.0,216.6 394.8,220.7 387.6,216.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="405.4,221.3 412.6,225.5 405.4,229.6 398.2,225.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="416.1,230.3 423.3,234.4 416.1,238.6 408.9,234.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="366.0,174.4 373.2,178.5 366.0,182.7 358.8,178.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="376.6,183.3 383.8,187.5 376.6,191.6 369.4,187.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="387.3,192.2 394.5,196.4 387.3,200.5 380.1,196.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="397.9,201.2 405.1,205.3 397.9,209.5 390.7,205.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="408.6,210.1 415.8,214.2 408.6,218.4 401.4,214.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="419.2,219.0 426.4,223.2 419.2,227.3 412.0,223.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.322s"><polygon points="422.7,210.1 429.9,214.2 429.9,236.2 422.7,232.1" fill="#7d3213" /><polygon points="429.9,214.2 437.1,210.1 437.1,232.1 429.9,236.2" fill="#57220c" /><polygon points="429.9,205.9 437.1,210.1 429.9,214.2 422.7,210.1" fill="#a6451a" /></g>
+    <polygon data-tile="1" points="379.8,172.1 387.0,176.2 379.8,180.4 372.6,176.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="390.4,181.0 397.6,185.1 390.4,189.3 383.2,185.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.336s"><polygon points="393.9,181.1 401.1,185.2 401.1,198.2 393.9,194.1" fill="#4d2211" /><polygon points="401.1,185.2 408.3,181.1 408.3,194.1 401.1,198.2" fill="#33160b" /><polygon points="401.1,176.9 408.3,181.1 401.1,185.2 393.9,181.1" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="411.7,198.8 418.9,203.0 411.7,207.1 404.5,203.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="422.4,207.8 429.6,211.9 422.4,216.1 415.2,211.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="433.1,216.7 440.3,220.8 433.1,225.0 425.9,220.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="443.7,225.6 450.9,229.8 443.7,233.9 436.5,229.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="393.6,169.7 400.8,173.9 393.6,178.0 386.4,173.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.350s"><polygon points="397.1,176.8 404.3,181.0 404.3,187.0 397.1,182.8" fill="#4d2211" /><polygon points="404.3,181.0 411.5,176.8 411.5,182.8 404.3,187.0" fill="#33160b" /><polygon points="404.3,172.7 411.5,176.8 404.3,181.0 397.1,176.8" fill="#6e3118" /></g>
+    <g class="bar" data-tile="1" style="animation-delay:0.350s"><polygon points="407.7,178.7 414.9,182.9 414.9,195.9 407.7,191.7" fill="#4d2211" /><polygon points="414.9,182.9 422.1,178.7 422.1,191.7 414.9,195.9" fill="#33160b" /><polygon points="414.9,174.6 422.1,178.7 414.9,182.9 407.7,178.7" fill="#6e3118" /></g>
+    <g class="bar" data-tile="1" style="animation-delay:0.350s"><polygon points="418.4,197.7 425.6,201.8 425.6,204.8 418.4,200.7" fill="#4d2211" /><polygon points="425.6,201.8 432.8,197.7 432.8,200.7 425.6,204.8" fill="#33160b" /><polygon points="425.6,193.5 432.8,197.7 425.6,201.8 418.4,197.7" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="436.2,205.4 443.4,209.6 436.2,213.7 429.0,209.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.350s"><polygon points="439.7,208.5 446.9,212.7 446.9,222.7 439.7,218.5" fill="#4d2211" /><polygon points="446.9,212.7 454.1,208.5 454.1,218.5 446.9,222.7" fill="#33160b" /><polygon points="446.9,204.4 454.1,208.5 446.9,212.7 439.7,208.5" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="457.5,223.3 464.7,227.4 457.5,231.6 450.3,227.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="407.4,167.4 414.6,171.6 407.4,175.7 400.2,171.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.364s"><polygon points="410.9,174.5 418.1,178.6 418.1,184.6 410.9,180.5" fill="#4d2211" /><polygon points="418.1,178.6 425.3,174.5 425.3,180.5 418.1,184.6" fill="#33160b" /><polygon points="418.1,170.3 425.3,174.5 418.1,178.6 410.9,174.5" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="428.7,185.3 435.9,189.4 428.7,193.6 421.5,189.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="439.4,194.2 446.6,198.3 439.4,202.5 432.2,198.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="450.0,203.1 457.2,207.3 450.0,211.4 442.8,207.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="460.7,212.0 467.9,216.2 460.7,220.3 453.5,216.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.364s"><polygon points="464.2,209.1 471.4,213.3 471.4,229.3 464.2,225.1" fill="#7d3213" /><polygon points="471.4,213.3 478.6,209.1 478.6,225.1 471.4,229.3" fill="#57220c" /><polygon points="471.4,205.0 478.6,209.1 471.4,213.3 464.2,209.1" fill="#a6451a" /></g>
+    <polygon data-tile="1" points="421.2,165.1 428.4,169.3 421.2,173.4 414.0,169.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="431.9,174.0 439.1,178.2 431.9,182.3 424.7,178.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="442.6,182.9 449.8,187.1 442.6,191.2 435.4,187.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.378s"><polygon points="446.0,193.0 453.2,197.2 453.2,200.2 446.0,196.0" fill="#4d2211" /><polygon points="453.2,197.2 460.4,193.0 460.4,196.0 453.2,200.2" fill="#33160b" /><polygon points="453.2,188.9 460.4,193.0 453.2,197.2 446.0,193.0" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="463.9,200.8 471.1,204.9 463.9,209.1 456.7,204.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.378s"><polygon points="467.3,207.9 474.5,212.0 474.5,218.0 467.3,213.9" fill="#4d2211" /><polygon points="474.5,212.0 481.7,207.9 481.7,213.9 474.5,218.0" fill="#33160b" /><polygon points="474.5,203.7 481.7,207.9 474.5,212.0 467.3,207.9" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="485.2,218.6 492.4,222.8 485.2,226.9 478.0,222.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="435.1,162.8 442.3,166.9 435.1,171.1 427.9,166.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="445.7,171.7 452.9,175.9 445.7,180.0 438.5,175.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="456.4,180.6 463.6,184.8 456.4,188.9 449.2,184.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="467.0,189.5 474.2,193.7 467.0,197.8 459.8,193.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="477.7,198.5 484.9,202.6 477.7,206.8 470.5,202.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="488.4,207.4 495.6,211.5 488.4,215.7 481.2,211.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.392s"><polygon points="491.8,188.5 499.0,192.6 499.0,224.6 491.8,220.5" fill="#b34817" /><polygon points="499.0,192.6 506.2,188.5 506.2,220.5 499.0,224.6" fill="#82320e" /><polygon points="499.0,184.3 506.2,188.5 499.0,192.6 491.8,188.5" fill="#e06024" /></g>
+    <g class="bar" data-tile="1" style="animation-delay:0.406s"><polygon points="441.7,116.6 448.9,120.8 448.9,168.8 441.7,164.6" fill="#e06c33" /><polygon points="448.9,120.8 456.1,116.6 456.1,164.6 448.9,168.8" fill="#ad4d1f" /><polygon points="448.9,112.5 456.1,116.6 448.9,120.8 441.7,116.6" fill="#ff9a66" /></g>
+    <polygon data-tile="1" points="459.6,169.4 466.8,173.5 459.6,177.7 452.4,173.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="470.2,178.3 477.4,182.4 470.2,186.6 463.0,182.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="480.9,187.2 488.1,191.4 480.9,195.5 473.7,191.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="491.5,196.1 498.7,200.3 491.5,204.4 484.3,200.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="502.2,205.1 509.4,209.2 502.2,213.4 495.0,209.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="512.8,214.0 520.0,218.1 512.8,222.3 505.6,218.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="462.7,158.1 469.9,162.3 462.7,166.4 455.5,162.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="473.4,167.1 480.6,171.2 473.4,175.4 466.2,171.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="484.0,176.0 491.2,180.1 484.0,184.3 476.8,180.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.420s"><polygon points="487.5,167.0 494.7,171.2 494.7,193.2 487.5,189.0" fill="#7d3213" /><polygon points="494.7,171.2 501.9,167.0 501.9,189.0 494.7,193.2" fill="#57220c" /><polygon points="494.7,162.9 501.9,167.0 494.7,171.2 487.5,167.0" fill="#a6451a" /></g>
+    <polygon data-tile="1" points="505.3,193.8 512.5,198.0 505.3,202.1 498.1,198.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="516.0,202.7 523.2,206.9 516.0,211.0 508.8,206.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="526.7,211.7 533.9,215.8 526.7,220.0 519.5,215.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="476.5,155.8 483.7,160.0 476.5,164.1 469.3,160.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="487.2,164.7 494.4,168.9 487.2,173.0 480.0,168.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="497.9,173.7 505.1,177.8 497.9,182.0 490.7,177.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="508.5,182.6 515.7,186.7 508.5,190.9 501.3,186.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="519.2,191.5 526.4,195.6 519.2,199.8 512.0,195.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="529.8,200.4 537.0,204.6 529.8,208.7 522.6,204.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="540.5,209.3 547.7,213.5 540.5,217.6 533.3,213.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="490.4,153.5 497.6,157.6 490.4,161.8 483.2,157.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="501.0,162.4 508.2,166.6 501.0,170.7 493.8,166.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="511.7,171.3 518.9,175.5 511.7,179.6 504.5,175.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="522.3,180.2 529.5,184.4 522.3,188.5 515.1,184.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="533.0,189.2 540.2,193.3 533.0,197.5 525.8,193.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="543.6,198.1 550.8,202.2 543.6,206.4 536.4,202.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="554.3,207.0 561.5,211.2 554.3,215.3 547.1,211.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="504.2,151.2 511.4,155.3 504.2,159.5 497.0,155.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="514.8,160.1 522.0,164.2 514.8,168.4 507.6,164.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="525.5,169.0 532.7,173.2 525.5,177.3 518.3,173.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="536.2,177.9 543.4,182.1 536.2,186.2 529.0,182.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="546.8,186.8 554.0,191.0 546.8,195.1 539.6,191.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="557.5,195.8 564.7,199.9 557.5,204.1 550.3,199.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="568.1,204.7 575.3,208.8 568.1,213.0 560.9,208.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="518.0,148.8 525.2,153.0 518.0,157.1 510.8,153.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="528.7,157.8 535.9,161.9 528.7,166.1 521.5,161.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="539.3,166.7 546.5,170.8 539.3,175.0 532.1,170.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="550.0,175.6 557.2,179.8 550.0,183.9 542.8,179.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="560.6,184.5 567.8,188.7 560.6,192.8 553.4,188.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="571.3,193.4 578.5,197.6 571.3,201.7 564.1,197.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="582.0,202.4 589.2,206.5 582.0,210.7 574.8,206.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="531.8,146.5 539.0,150.7 531.8,154.8 524.6,150.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="542.5,155.4 549.7,159.6 542.5,163.7 535.3,159.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="553.2,164.4 560.4,168.5 553.2,172.7 546.0,168.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="563.8,173.3 571.0,177.4 563.8,181.6 556.6,177.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="574.5,182.2 581.7,186.3 574.5,190.5 567.3,186.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="585.1,191.1 592.3,195.3 585.1,199.4 577.9,195.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="595.8,200.0 603.0,204.2 595.8,208.3 588.6,204.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="545.7,144.2 552.9,148.3 545.7,152.5 538.5,148.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="556.3,153.1 563.5,157.3 556.3,161.4 549.1,157.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="567.0,162.0 574.2,166.2 567.0,170.3 559.8,166.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="577.6,171.0 584.8,175.1 577.6,179.3 570.4,175.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="588.3,179.9 595.5,184.0 588.3,188.2 581.1,184.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="598.9,188.8 606.1,192.9 598.9,197.1 591.7,192.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="609.6,197.7 616.8,201.9 609.6,206.0 602.4,201.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="559.5,141.9 566.7,146.0 559.5,150.2 552.3,146.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="570.1,150.8 577.3,154.9 570.1,159.1 562.9,154.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="580.8,159.7 588.0,163.9 580.8,168.0 573.6,163.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="591.5,168.6 598.7,172.8 591.5,176.9 584.3,172.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="602.1,177.6 609.3,181.7 602.1,185.9 594.9,181.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="612.8,186.5 620.0,190.6 612.8,194.8 605.6,190.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="623.4,195.4 630.6,199.5 623.4,203.7 616.2,199.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="573.3,139.5 580.5,143.7 573.3,147.8 566.1,143.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="584.0,148.5 591.2,152.6 584.0,156.8 576.8,152.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.532s"><polygon points="587.4,158.5 594.6,162.7 594.6,165.7 587.4,161.5" fill="#4d2211" /><polygon points="594.6,162.7 601.8,158.5 601.8,161.5 594.6,165.7" fill="#33160b" /><polygon points="594.6,154.4 601.8,158.5 594.6,162.7 587.4,158.5" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="605.3,166.3 612.5,170.5 605.3,174.6 598.1,170.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.532s"><polygon points="608.7,157.4 615.9,161.5 615.9,183.5 608.7,179.4" fill="#7d3213" /><polygon points="615.9,161.5 623.1,157.4 623.1,179.4 615.9,183.5" fill="#57220c" /><polygon points="615.9,153.2 623.1,157.4 615.9,161.5 608.7,157.4" fill="#a6451a" /></g>
+    <polygon data-tile="1" points="626.6,184.2 633.8,188.3 626.6,192.5 619.4,188.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.532s"><polygon points="630.0,143.2 637.2,147.4 637.2,201.4 630.0,197.2" fill="#e06c33" /><polygon points="637.2,147.4 644.4,143.2 644.4,197.2 637.2,201.4" fill="#ad4d1f" /><polygon points="637.2,139.1 644.4,143.2 637.2,147.4 630.0,143.2" fill="#ff9a66" /></g>
+    <polygon data-tile="1" points="587.1,137.2 594.3,141.4 587.1,145.5 579.9,141.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.546s"><polygon points="590.6,144.3 597.8,148.4 597.8,154.4 590.6,150.3" fill="#4d2211" /><polygon points="597.8,148.4 605.0,144.3 605.0,150.3 597.8,154.4" fill="#33160b" /><polygon points="597.8,140.1 605.0,144.3 597.8,148.4 590.6,144.3" fill="#6e3118" /></g>
+    <polygon data-tile="1" points="608.4,155.1 615.6,159.2 608.4,163.4 601.2,159.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="619.1,164.0 626.3,168.1 619.1,172.3 611.9,168.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="629.8,172.9 637.0,177.1 629.8,181.2 622.6,177.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="640.4,181.8 647.6,186.0 640.4,190.1 633.2,186.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="651.1,190.7 658.3,194.9 651.1,199.0 643.9,194.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="601.0,134.9 608.2,139.0 601.0,143.2 593.8,139.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="611.6,143.8 618.8,148.0 611.6,152.1 604.4,148.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="622.3,152.7 629.5,156.9 622.3,161.0 615.1,156.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="632.9,161.7 640.1,165.8 632.9,170.0 625.7,165.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="643.6,170.6 650.8,174.7 643.6,178.9 636.4,174.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="654.2,179.5 661.4,183.7 654.2,187.8 647.0,183.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="664.9,188.4 672.1,192.6 664.9,196.7 657.7,192.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="614.8,132.6 622.0,136.7 614.8,140.9 607.6,136.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="625.4,141.5 632.6,145.6 625.4,149.8 618.2,145.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="636.1,150.4 643.3,154.6 636.1,158.7 628.9,154.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="646.8,159.3 654.0,163.5 646.8,167.6 639.6,163.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="657.4,168.3 664.6,172.4 657.4,176.6 650.2,172.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="668.1,177.2 675.3,181.3 668.1,185.5 660.9,181.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="678.7,186.1 685.9,190.3 678.7,194.4 671.5,190.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="628.6,130.2 635.8,134.4 628.6,138.5 621.4,134.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="639.3,139.2 646.5,143.3 639.3,147.5 632.1,143.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="649.9,148.1 657.1,152.2 649.9,156.4 642.7,152.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="660.6,157.0 667.8,161.2 660.6,165.3 653.4,161.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="671.2,165.9 678.4,170.1 671.2,174.2 664.0,170.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="681.9,174.9 689.1,179.0 681.9,183.2 674.7,179.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="692.5,183.8 699.7,187.9 692.5,192.1 685.3,187.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="642.4,127.9 649.6,132.1 642.4,136.2 635.2,132.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="653.1,136.8 660.3,141.0 653.1,145.1 645.9,141.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="663.7,145.8 670.9,149.9 663.7,154.1 656.5,149.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="674.4,154.7 681.6,158.8 674.4,163.0 667.2,158.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="685.1,163.6 692.3,167.8 685.1,171.9 677.9,167.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="695.7,172.5 702.9,176.7 695.7,180.8 688.5,176.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="706.4,181.5 713.6,185.6 706.4,189.8 699.2,185.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="656.3,125.6 663.5,129.7 656.3,133.9 649.1,129.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="666.9,134.5 674.1,138.7 666.9,142.8 659.7,138.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="677.6,143.4 684.8,147.6 677.6,151.7 670.4,147.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="688.2,152.4 695.4,156.5 688.2,160.7 681.0,156.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="698.9,161.3 706.1,165.4 698.9,169.6 691.7,165.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="709.5,170.2 716.7,174.4 709.5,178.5 702.3,174.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="720.2,179.1 727.4,183.3 720.2,187.4 713.0,183.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="670.1,123.3 677.3,127.4 670.1,131.6 662.9,127.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="680.7,132.2 687.9,136.3 680.7,140.5 673.5,136.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="691.4,141.1 698.6,145.3 691.4,149.4 684.2,145.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="702.0,150.0 709.2,154.2 702.0,158.3 694.8,154.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="712.7,159.0 719.9,163.1 712.7,167.3 705.5,163.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="723.4,167.9 730.6,172.0 723.4,176.2 716.2,172.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="734.0,176.8 741.2,181.0 734.0,185.1 726.8,181.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="683.9,120.9 691.1,125.1 683.9,129.2 676.7,125.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="694.6,129.9 701.8,134.0 694.6,138.2 687.4,134.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="705.2,138.8 712.4,142.9 705.2,147.1 698.0,142.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="715.9,147.7 723.1,151.9 715.9,156.0 708.7,151.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="726.5,156.6 733.7,160.8 726.5,164.9 719.3,160.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="737.2,165.6 744.4,169.7 737.2,173.9 730.0,169.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="747.8,174.5 755.0,178.6 747.8,182.8 740.6,178.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="697.7,118.6 704.9,122.8 697.7,126.9 690.5,122.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="708.4,127.5 715.6,131.7 708.4,135.8 701.2,131.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="719.0,136.5 726.2,140.6 719.0,144.8 711.8,140.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="729.7,145.4 736.9,149.5 729.7,153.7 722.5,149.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="740.4,154.3 747.6,158.5 740.4,162.6 733.2,158.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="751.0,163.2 758.2,167.4 751.0,171.5 743.8,167.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="761.7,172.2 768.9,176.3 761.7,180.5 754.5,176.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="711.6,116.3 718.8,120.4 711.6,124.6 704.4,120.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="722.2,125.2 729.4,129.4 722.2,133.5 715.0,129.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="732.9,134.1 740.1,138.3 732.9,142.4 725.7,138.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="743.5,143.1 750.7,147.2 743.5,151.4 736.3,147.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="754.2,152.0 761.4,156.1 754.2,160.3 747.0,156.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="764.8,160.9 772.0,165.1 764.8,169.2 757.6,165.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="775.5,169.8 782.7,174.0 775.5,178.1 768.3,174.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="725.4,114.0 732.6,118.1 725.4,122.3 718.2,118.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="736.0,122.9 743.2,127.0 736.0,131.2 728.8,127.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="746.7,131.8 753.9,136.0 746.7,140.1 739.5,136.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="757.3,140.7 764.5,144.9 757.3,149.0 750.1,144.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="768.0,149.7 775.2,153.8 768.0,158.0 760.8,153.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="778.7,158.6 785.9,162.7 778.7,166.9 771.5,162.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="789.3,167.5 796.5,171.7 789.3,175.8 782.1,171.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="739.2,111.6 746.4,115.8 739.2,119.9 732.0,115.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="749.9,120.6 757.1,124.7 749.9,128.9 742.7,124.7" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="760.5,129.5 767.7,133.6 760.5,137.8 753.3,133.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="771.2,138.4 778.4,142.6 771.2,146.7 764.0,142.6" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="781.8,147.3 789.0,151.5 781.8,155.6 774.6,151.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="792.5,156.3 799.7,160.4 792.5,164.6 785.3,160.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="803.1,165.2 810.3,169.3 803.1,173.5 795.9,169.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="753.0,109.3 760.2,113.5 753.0,117.6 745.8,113.5" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="763.7,118.2 770.9,122.4 763.7,126.5 756.5,122.4" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="774.3,127.2 781.5,131.3 774.3,135.5 767.1,131.3" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="785.0,136.1 792.2,140.2 785.0,144.4 777.8,140.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="795.6,145.0 802.8,149.2 795.6,153.3 788.4,149.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="806.3,153.9 813.5,158.1 806.3,162.2 799.1,158.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="817.0,162.9 824.2,167.0 817.0,171.2 809.8,167.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="766.8,107.0 774.0,111.2 766.8,115.3 759.6,111.2" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="777.5,115.9 784.7,120.1 777.5,124.2 770.3,120.1" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="788.2,124.8 795.4,129.0 788.2,133.1 781.0,129.0" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="798.8,133.8 806.0,137.9 798.8,142.1 791.6,137.9" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <polygon data-tile="1" points="809.5,142.7 816.7,146.8 809.5,151.0 802.3,146.8" fill="#221338" stroke="#070309" stroke-opacity="0.35" stroke-width="0.4" />
+    <g class="bar" data-tile="1" style="animation-delay:0.728s"><polygon points="812.9,149.8 820.1,153.9 820.1,159.9 812.9,155.8" fill="#4d2211" /><polygon points="820.1,153.9 827.3,149.8 827.3,155.8 820.1,159.9" fill="#33160b" /><polygon points="820.1,145.6 827.3,149.8 820.1,153.9 812.9,149.8" fill="#6e3118" /></g>
+    <g class="bar" data-tile="1" style="animation-delay:0.728s"><polygon points="823.6,158.7 830.8,162.8 830.8,168.8 823.6,164.7" fill="#4d2211" /><polygon points="830.8,162.8 838.0,158.7 838.0,164.7 830.8,168.8" fill="#33160b" /><polygon points="830.8,154.5 838.0,158.7 830.8,162.8 823.6,158.7" fill="#6e3118" /></g>
+    <text x="48.0" y="312.0" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Dec</text>
+    <text x="75.6" y="312.0" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Jan</text>
+    <text x="130.9" y="312.0" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Feb</text>
+    <text x="186.2" y="312.0" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Mar</text>
+    <text x="255.4" y="301.1" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Apr</text>
+    <text x="310.7" y="291.8" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">May</text>
+    <text x="379.8" y="280.2" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Jun</text>
+    <text x="435.1" y="270.9" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Jul</text>
+    <text x="490.4" y="261.6" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Aug</text>
+    <text x="559.5" y="250.0" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Sep</text>
+    <text x="614.8" y="240.7" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Oct</text>
+    <text x="670.1" y="231.4" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Nov</text>
+    <text x="739.2" y="219.8" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#a99fbb">Dec</text>
+    <text x="28" y="340" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#a99fbb">LESS</text>
+    <rect x="66" y="330" width="11" height="11" rx="3" fill="#221338" /><rect x="82" y="330" width="11" height="11" rx="3" fill="#6e3118" /><rect x="98" y="330" width="11" height="11" rx="3" fill="#a6451a" /><rect x="114" y="330" width="11" height="11" rx="3" fill="#e06024" /><rect x="130" y="330" width="11" height="11" rx="3" fill="#ff9a66" />
+    <text x="152" y="340" class="mono" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#a99fbb">MORE</text>
   
 </svg>
