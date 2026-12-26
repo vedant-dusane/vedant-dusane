@@ -1,6 +1,6 @@
 <p align="center">
 <!-- POSTER:START -->
-<img src="assets/poster.svg" width="100%" alt="Vedant Dusane (@vedant-dusane) — full-stack developer, information technology student, open to collaborate — Tech stack: React, TypeScript, Next.js, Node.js, Java, Spring Boot, Python, MySQL, MongoDB, PostgreSQL, Redis, Docker — Public contributions: 0 in the last 12 months" />
+<img src="assets/poster.svg" width="100%" alt="Vedant Dusane (@vedant-dusane) — full-stack developer, information technology student, open to collaborate — Tech stack: React, TypeScript, Next.js, Node.js, Java, Spring Boot, Python, MySQL, MongoDB, PostgreSQL, Redis, Docker — Pinned projects: FarmTrack, LedgerX, PathWise, Smart-Clinic — Public contributions: 410 in the last 12 months" />
 <!-- POSTER:END -->
 </p>
 
@@ -10,7 +10,7 @@
 
 <p align="center">
 <!-- PROJECT_LINKS:START -->
-<a href="https://github.com/vedant-dusane?tab=repositories">GitHub Repositories</a>
+<a href="https://github.com/vedant-dusane/FarmTrack">FarmTrack</a> · <a href="https://github.com/vedant-dusane/LedgerX">LedgerX</a> · <a href="https://github.com/vedant-dusane/PathWise">PathWise</a> · <a href="https://github.com/vedant-dusane/Smart-Clinic">Smart-Clinic</a>
 <!-- PROJECT_LINKS:END -->
 </p>
 
