@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import { fileURLToPath } from "node:url";
 import { XMLValidator } from "fast-xml-parser";
 import { computeLanguageBreakdown, computeStreaks } from "../src/stats.mjs";
+import { generateCitySvg } from "../src/generators.mjs";
 import { selectProjects } from "../src/github-data.mjs";
 import { LIMITS } from "../src/tokens.mjs";
 
@@ -160,4 +161,23 @@ test("computeLanguageBreakdown weights by repo size and caps to 4", () => {
   assert.equal(out[0].name, "TypeScript");
   assert.equal(out[0].percent, 60);
   assert.equal(out.length, 3);
+});
+
+test("generateCitySvg renders 7x53 true isometric tiles with 3-face colors, no negative coords, under 150 KB", () => {
+  const weeks = Array.from({ length: 53 }, (_, w) => ({
+    contributionDays: Array.from({ length: 7 }, (__, d) => ({
+      date: `2026-${String(((w * 7 + d) % 12) + 1).padStart(2, "0")}-01`,
+      contributionCount: (w + d) % 9,
+    })),
+  }));
+  const svg = generateCitySvg(weeks, 338);
+  assert.equal(XMLValidator.validate(svg), true);
+  assert.equal((svg.match(/data-tile="1"/g) || []).length, 371);
+  assert.ok(
+    svg.includes("#ff9a66") &&
+      svg.includes("#e06c33") &&
+      svg.includes("#ad4d1f"),
+  );
+  assert.ok(!/points="[^"]*-\d/.test(svg), "Found negative polygon coordinate");
+  assert.ok(Buffer.byteLength(svg, "utf8") < LIMITS.maxSvgBytes);
 });

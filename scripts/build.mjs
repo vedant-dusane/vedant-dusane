@@ -188,38 +188,26 @@ async function main() {
   readme = replaceBlock(readme, "INTRO", config.intro);
 
   if (projects.length > 0) {
-    const rows = [];
-    for (let i = 0; i < projects.length; i += 2) {
-      const cells = projects.slice(i, i + 2).map((p) => {
+    const cards = projects
+      .map((p) => {
         const slug = p.name.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
-        return `    <td width="50%"><a href="${p.url}"><img src="./assets/projects/${slug}.svg" alt="${p.name}: ${p.description}" width="100%" /></a></td>`;
-      });
-      rows.push(`  <tr>\n${cells.join("\n")}\n  </tr>`);
-    }
-    readme = replaceBlock(
-      readme,
-      "PROJECTS",
-      `<table>\n${rows.join("\n")}\n</table>`,
-    );
+        return `<a href="${p.url}"><img src="./assets/projects/${slug}.svg" alt="${p.name}: ${p.description}" width="49.9%" /></a>`;
+      })
+      .join("");
+    readme = replaceBlock(readme, "PROJECTS", cards);
   } else {
     const existing = fs
       .readdirSync(PROJECTS_DIR)
       .filter((f) => f.endsWith(".svg"))
       .sort();
     if (existing.length > 0) {
-      const rows = [];
-      for (let i = 0; i < existing.length; i += 2) {
-        const cells = existing.slice(i, i + 2).map((f) => {
+      const cards = existing
+        .map((f) => {
           const name = f.replace(/\.svg$/, "");
-          return `    <td width="50%"><a href="https://github.com/${config.handle}/${name}"><img src="./assets/projects/${f}" alt="${name}" width="100%" /></a></td>`;
-        });
-        rows.push(`  <tr>\n${cells.join("\n")}\n  </tr>`);
-      }
-      readme = replaceBlock(
-        readme,
-        "PROJECTS",
-        `<table>\n${rows.join("\n")}\n</table>`,
-      );
+          return `<a href="https://github.com/${config.handle}/${name}"><img src="./assets/projects/${f}" alt="${name}" width="49.9%" /></a>`;
+        })
+        .join("");
+      readme = replaceBlock(readme, "PROJECTS", cards);
     }
   }
 

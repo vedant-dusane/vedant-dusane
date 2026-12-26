@@ -462,70 +462,151 @@ export function generateStreakSvg(streak) {
 }
 
 /**
- * 9. city.svg (888x260) — isometric contribution city built from 52 weeks
+ * 9. city.svg (888x360) — true 30-degree isometric contribution city
+ *    - 7 weekdays x 53 weeks, drawn back-to-front
+ *    - 3-face prisms: lighter top, mid left, darker right
+ *    - height capped at 95th percentile, min 2px for any contribution, 0 = flat tile
  */
 export function generateCitySvg(weeks, totalContributions) {
-  const palette = [
-    COLORS.city0,
-    COLORS.city1,
-    COLORS.city2,
-    COLORS.city3,
-    COLORS.city4,
+  const faces = COLORS.cityFaces;
+  const recentWeeks = (weeks || []).slice(-53);
+
+  const positives = [];
+  for (const wk of recentWeeks) {
+    for (const day of wk?.contributionDays || []) {
+      const c = Number(day?.contributionCount ?? 0);
+      if (c > 0) positives.push(c);
+    }
+  }
+  positives.sort((a, b) => a - b);
+  const p95 =
+    positives.length > 0
+      ? positives[
+          Math.min(positives.length - 1, Math.floor(positives.length * 0.95))
+        ]
+      : 1;
+
+  const hw = 7.2;
+  const hh = 4.15;
+  const originX = 48;
+  const originY = 232;
+  const maxH = 54;
+  const numWeeks = Math.max(53, recentWeeks.length);
+  const months = [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
   ];
-  const recentWeeks = (weeks || []).slice(-52);
+  const monthLabels = [];
+  let lastMonth = -1;
 
-  const iso = (w, d) => ({
-    x: 444 + (w - 26) * 14.2 + (d - 3) * 11,
-    y: 148 + (w - 26) * 0.1 + (d - 3) * 14.5,
-  });
+  const prisms = [];
+  for (let w = 0; w < numWeeks; w += 1) {
+    const wkDays = recentWeeks[w]?.contributionDays || [];
+    for (let d = 0; d < 7; d += 1) {
+      const day = wkDays[d];
+      const count = Number(day?.contributionCount ?? 0);
+      if (d === 0 && day?.date) {
+        const m = parseInt(day.date.slice(5, 7), 10) - 1;
+        if (m >= 0 && m < 12 && m !== lastMonth) {
+          lastMonth = m;
+          const mx = originX + w * hw * 1.92;
+          const my = originY + w * -hh * 0.56 + 104;
+          if (mx > 36 && mx < 850) {
+            monthLabels.push(
+              `<text x="${mx.toFixed(1)}" y="${Math.min(312, Math.max(200, my)).toFixed(1)}" class="mono" font-family="${FONTS.mono}" font-size="9.5" font-weight="500" fill="${COLORS.muted}">${months[m]}</text>`,
+            );
+          }
+        }
+      }
 
-  const bars = [];
-  for (let w = 0; w < recentWeeks.length; w += 1) {
-    const days = recentWeeks[w]?.contributionDays || [];
-    for (let d = 0; d < days.length; d += 1) {
-      const count = Number(days[d]?.contributionCount ?? 0);
+      const cx = originX + w * (hw * 1.92) + d * (hw * 1.48);
+      const cy = originY + w * (-hh * 0.56) + d * (hh * 2.15);
+
       const level =
-        count === 0 ? 0 : count <= 2 ? 1 : count <= 5 ? 2 : count <= 10 ? 3 : 4;
-      const h = count === 0 ? 5 : Math.min(48, 8 + count * 4.5);
-      const { x, y } = iso(w, d);
-      const color = palette[level];
-      const topY = y - h;
-      bars.push(
-        `<g class="bar" style="animation-delay:${(w * 0.015).toFixed(3)}s">
-          <rect x="${x.toFixed(1)}" y="${topY.toFixed(1)}" width="10" height="${h.toFixed(1)}" rx="2" fill="${color}" />
-        </g>`,
-      );
+        count === 0
+          ? 0
+          : count <= Math.max(1, p95 * 0.25)
+            ? 1
+            : count <= Math.max(2, p95 * 0.5)
+              ? 2
+              : count <= Math.max(4, p95 * 0.8)
+                ? 3
+                : 4;
+      const h =
+        count === 0
+          ? 0
+          : Math.max(
+              2,
+              Math.min(
+                maxH,
+                Math.round((Math.min(count, p95) / Math.max(1, p95)) * maxH),
+              ),
+            );
+      const shade = faces[level];
+
+      const top = `${cx.toFixed(1)},${(cy - h - hh).toFixed(1)}`;
+      const right = `${(cx + hw).toFixed(1)},${(cy - h).toFixed(1)}`;
+      const bottom = `${cx.toFixed(1)},${(cy - h + hh).toFixed(1)}`;
+      const left = `${(cx - hw).toFixed(1)},${(cy - h).toFixed(1)}`;
+
+      if (h === 0) {
+        prisms.push(
+          `<polygon data-tile="1" points="${top} ${right} ${bottom} ${left}" fill="${shade.top}" stroke="${COLORS.bg}" stroke-opacity="0.35" stroke-width="0.4" />`,
+        );
+      } else {
+        const bRight = `${(cx + hw).toFixed(1)},${cy.toFixed(1)}`;
+        const bBottom = `${cx.toFixed(1)},${(cy + hh).toFixed(1)}`;
+        const bLeft = `${(cx - hw).toFixed(1)},${cy.toFixed(1)}`;
+        prisms.push(
+          `<g class="bar" data-tile="1" style="animation-delay:${(w * 0.014).toFixed(3)}s">` +
+            `<polygon points="${left} ${bottom} ${bBottom} ${bLeft}" fill="${shade.left}" />` +
+            `<polygon points="${bottom} ${right} ${bRight} ${bBottom}" fill="${shade.right}" />` +
+            `<polygon points="${top} ${right} ${bottom} ${left}" fill="${shade.top}" />` +
+            `</g>`,
+        );
+      }
     }
   }
 
   const styles = `
     @keyframes riseIn {
-      from { opacity: 0; transform: translateY(8px); }
+      from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    .bar { animation: riseIn 0.8s ease-out both; }
+    .bar { animation: riseIn 0.75s ease-out both; }
   `;
 
   const body = `
-    <rect x="0.5" y="0.5" width="887" height="259" rx="20" fill="${COLORS.card}" stroke="${COLORS.borderCard}" stroke-width="1" />
+    <rect x="0.5" y="0.5" width="887" height="359" rx="20" fill="${COLORS.card}" stroke="${COLORS.borderCard}" stroke-width="1" />
     <text x="28" y="34" class="mono" font-family="${FONTS.mono}" font-size="11" font-weight="500" letter-spacing="0.16em" fill="${COLORS.accText}">CONTRIBUTION CITY</text>
-    <text x="860" y="34" text-anchor="end" class="mono" font-family="${FONTS.mono}" font-size="11.5" font-weight="500" fill="${COLORS.soft}">${totalContributions} PUBLIC CONTRIBUTIONS · LAST 52 WEEKS</text>
-    ${bars.join("\n    ")}
-    <text x="28" y="242" class="mono" font-family="${FONTS.mono}" font-size="10.5" font-weight="500" fill="${COLORS.muted}">LESS</text>
-    ${palette
+    <text x="860" y="34" text-anchor="end" class="mono" font-family="${FONTS.mono}" font-size="11.5" font-weight="500" fill="${COLORS.soft}">${totalContributions} PUBLIC CONTRIBUTIONS · LAST 12 MONTHS</text>
+    ${prisms.join("\n    ")}
+    ${monthLabels.join("\n    ")}
+    <text x="28" y="340" class="mono" font-family="${FONTS.mono}" font-size="10.5" font-weight="500" fill="${COLORS.muted}">LESS</text>
+    ${faces
       .map(
-        (c, i) =>
-          `<rect x="${66 + i * 16}" y="232" width="11" height="11" rx="3" fill="${c}" />`,
+        (f, i) =>
+          `<rect x="${66 + i * 16}" y="330" width="11" height="11" rx="3" fill="${f.top}" />`,
       )
       .join("")}
-    <text x="152" y="242" class="mono" font-family="${FONTS.mono}" font-size="10.5" font-weight="500" fill="${COLORS.muted}">MORE</text>
+    <text x="152" y="340" class="mono" font-family="${FONTS.mono}" font-size="10.5" font-weight="500" fill="${COLORS.muted}">MORE</text>
   `;
 
   return svgShell({
     width: 888,
-    height: 260,
+    height: 360,
     title: "Contribution city",
-    desc: `${totalContributions} public contributions over the last 52 weeks rendered in five flame-orange tones.`,
+    desc: `${totalContributions} public contributions over the last 12 months rendered as a true isometric city in five flame-orange tones.`,
     styles,
     body,
   });

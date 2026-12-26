@@ -36,6 +36,15 @@ export const COLORS = {
   city3: "#cc4e1b",
   city4: "#ff8a52",
 
+  // True isometric 3-face shading (top = light, left = mid, right = dark)
+  cityFaces: [
+    { top: "#221338", left: "#180d29", right: "#11081d" },
+    { top: "#6e3118", left: "#4d2211", right: "#33160b" },
+    { top: "#a6451a", left: "#7d3213", right: "#57220c" },
+    { top: "#e06024", left: "#b34817", right: "#82320e" },
+    { top: "#ff9a66", left: "#e06c33", right: "#ad4d1f" },
+  ],
+
   // Violet family (h ~ 285)
   violet: "#8f6af0",
   violetHi: "#b49af8",
